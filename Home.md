@@ -27,7 +27,11 @@
 `public  `[`if`](#svgpan_8js_1af5ea8bd8b0e968d48c903e56d0e3afd4)`(! window)`            | 
 `public function `[`show`](#svgpan_8js_1aa8d9f2083cafa2af98efafed94901079)`()`            | Show the graph in the middle of the view, scaled to fit
 `public function `[`init`](#svgpan_8js_1a898016c74bec720a57cce798a2ed4ee2)`(evt)`            | Register handlers
-`namespace `[`BGCTools`](#namespace_b_g_c_tools) | 
+`namespace `[`BGC::DataStructures::Generic`](#namespace_b_g_c_1_1_data_structures_1_1_generic) | 
+`namespace `[`BGC::Extensions`](#namespace_b_g_c_1_1_extensions) | 
+`namespace `[`BGC::Utility`](#namespace_b_g_c_1_1_utility) | 
+`class `[`ICollection`](#class_i_collection) | 
+`class `[`IEnumerator`](#class_i_enumerator) | 
 
 ## Members
 
@@ -85,31 +89,21 @@ Show the graph in the middle of the view, scaled to fit
 
 Register handlers
 
-# namespace `BGCTools` 
+# namespace `BGC::DataStructures::Generic` 
 
 ## Summary
 
  Members                        | Descriptions                                
 --------------------------------|---------------------------------------------
-`class `[`BGCTools::ArrayExtensions`](#class_b_g_c_tools_1_1_array_extensions) | 
-`class `[`BGCTools::Bag`](#class_b_g_c_tools_1_1_bag) | [Bag](#class_b_g_c_tools_1_1_bag) implemnetation: [https://algs4.cs.princeton.edu/13stacks/](https://algs4.cs.princeton.edu/13stacks/)
-`class `[`BGCTools::GraphicExtensions`](#class_b_g_c_tools_1_1_graphic_extensions) | Set of extensions to image that allow for easy modification of the image's color.
-`class `[`BGCTools::ListExtension`](#class_b_g_c_tools_1_1_list_extension) | Set of extensions for a list for easier use of ILists
+`class `[`BGC::DataStructures::Generic::Bag`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_bag) | Implementation of bag data structure. Refer to [https://algs4.cs.princeton.edu/13stacks/](https://algs4.cs.princeton.edu/13stacks/) for notes on how it suspposed to function and how this class can be improved
+`class `[`BGC::DataStructures::Generic::RingBuffer`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_ring_buffer) | Statically-sized ring buffer container.
+`class `[`BGC::DataStructures::Generic::RingBufferEnum`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_ring_buffer_enum) | [RingBuffer](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_ring_buffer) Enumerator class to enable proper list navigation.
 
-# class `BGCTools::ArrayExtensions` 
+# class `BGC::DataStructures::Generic::Bag` 
 
-## Summary
+Implementation of bag data structure. Refer to [https://algs4.cs.princeton.edu/13stacks/](https://algs4.cs.princeton.edu/13stacks/) for notes on how it suspposed to function and how this class can be improved
 
- Members                        | Descriptions                                
---------------------------------|---------------------------------------------
-
-## Members
-
-# class `BGCTools::Bag` 
-
-[Bag](#class_b_g_c_tools_1_1_bag) implemnetation: [https://algs4.cs.princeton.edu/13stacks/](https://algs4.cs.princeton.edu/13stacks/)
-
-: this class is okay but not perfect. My particular issue with it is 
+{This class is okay but not perfect. My particular issue with it is that I cannot clone the templates given. Cloning the templates would be ideal because we can keep the clean list safe from outside damage through modification. Inherently the code is less safe with this data structure if the programmer is not paying attention and making sure to program in cloning after a Pull and also not modifying the passed in list.} 
 
 #### Parameters
 * `T`
@@ -118,49 +112,49 @@ Register handlers
 
  Members                        | Descriptions                                
 --------------------------------|---------------------------------------------
-`public inline  `[`Bag`](#class_b_g_c_tools_1_1_bag_1a4b901d5e79f4e0583c73dad9a6d618b9)`(List< T > startingCleanList)` | Constructor method for bag with a list to build from
-`public inline  `[`Bag`](#class_b_g_c_tools_1_1_bag_1a89ac5797042f2cd751f2617f2bf18169)`(T[] startingCleanList)` | Constructor method for a bag with an array to build from
-`public inline void `[`Add`](#class_b_g_c_tools_1_1_bag_1a0f7cff173de78c67d296ac4d56f59729)`(T element)` | Add element to the bag
-`public inline void `[`AddToBoth`](#class_b_g_c_tools_1_1_bag_1a49c7f19118849bfea3c6f92bd32138dd)`(T element)` | add element to clean list and current bag
-`public inline void `[`Reset`](#class_b_g_c_tools_1_1_bag_1af3ca4a05860dc54d6f8d72fe87f3f98e)`()` | Rese tbag to have entire clean list
-`public inline T `[`Pull`](#class_b_g_c_tools_1_1_bag_1a1740cd92fdd3d4320469a545a385f727)`(bool autoReset)` | Pull from the bag and reset if autoreset is set to true else receive default value.
-`public inline bool `[`IsEmpty`](#class_b_g_c_tools_1_1_bag_1a4188795c44656cbbba7556ee502bc983)`()` | Returns whether or not the bag is empty
+`public inline  `[`Bag`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_bag_1a9f30d6800a20e470c9d5e91a85c85cfc)`(List< T > startingCleanList)` | Constructor method for bag with a list to build from
+`public inline  `[`Bag`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_bag_1a2acadd083b923e08d5bbabab66bd6492)`(T[] startingCleanList)` | Constructor method for a bag with an array to build from
+`public inline void `[`Add`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_bag_1af027787a3438a82559c9b230c8b3b4db)`(T element)` | Add element to the bag
+`public inline void `[`AddToBoth`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_bag_1a74fe9150b37d5280160ddb0b60e94394)`(T element)` | add element to clean list and current bag
+`public inline void `[`Reset`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_bag_1aaad99f592251ea3e692bc09a299bacda)`()` | Rese tbag to have entire clean list
+`public inline T `[`Pull`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_bag_1a973ad83603b8b21066784f14e3696c69)`(bool autoReset)` | Pull from the bag and reset if autoreset is set to true else receive default value.
+`public inline bool `[`IsEmpty`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_bag_1a4e9669d7074b3ae11330283c7feee630)`()` | Returns whether or not the bag is empty
 
 ## Members
 
-#### `public inline  `[`Bag`](#class_b_g_c_tools_1_1_bag_1a4b901d5e79f4e0583c73dad9a6d618b9)`(List< T > startingCleanList)` 
+#### `public inline  `[`Bag`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_bag_1a9f30d6800a20e470c9d5e91a85c85cfc)`(List< T > startingCleanList)` 
 
 Constructor method for bag with a list to build from
 
 #### Parameters
 * `startingCleanList`
 
-#### `public inline  `[`Bag`](#class_b_g_c_tools_1_1_bag_1a89ac5797042f2cd751f2617f2bf18169)`(T[] startingCleanList)` 
+#### `public inline  `[`Bag`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_bag_1a2acadd083b923e08d5bbabab66bd6492)`(T[] startingCleanList)` 
 
 Constructor method for a bag with an array to build from
 
 #### Parameters
 * `startingCleanList`
 
-#### `public inline void `[`Add`](#class_b_g_c_tools_1_1_bag_1a0f7cff173de78c67d296ac4d56f59729)`(T element)` 
+#### `public inline void `[`Add`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_bag_1af027787a3438a82559c9b230c8b3b4db)`(T element)` 
 
 Add element to the bag
 
 #### Parameters
 * `element`
 
-#### `public inline void `[`AddToBoth`](#class_b_g_c_tools_1_1_bag_1a49c7f19118849bfea3c6f92bd32138dd)`(T element)` 
+#### `public inline void `[`AddToBoth`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_bag_1a74fe9150b37d5280160ddb0b60e94394)`(T element)` 
 
 add element to clean list and current bag
 
 #### Parameters
 * `element`
 
-#### `public inline void `[`Reset`](#class_b_g_c_tools_1_1_bag_1af3ca4a05860dc54d6f8d72fe87f3f98e)`()` 
+#### `public inline void `[`Reset`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_bag_1aaad99f592251ea3e692bc09a299bacda)`()` 
 
 Rese tbag to have entire clean list
 
-#### `public inline T `[`Pull`](#class_b_g_c_tools_1_1_bag_1a1740cd92fdd3d4320469a545a385f727)`(bool autoReset)` 
+#### `public inline T `[`Pull`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_bag_1a973ad83603b8b21066784f14e3696c69)`(bool autoReset)` 
 
 Pull from the bag and reset if autoreset is set to true else receive default value.
 
@@ -169,13 +163,215 @@ Pull from the bag and reset if autoreset is set to true else receive default val
 
 #### Returns
 
-#### `public inline bool `[`IsEmpty`](#class_b_g_c_tools_1_1_bag_1a4188795c44656cbbba7556ee502bc983)`()` 
+#### `public inline bool `[`IsEmpty`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_bag_1a4e9669d7074b3ae11330283c7feee630)`()` 
 
 Returns whether or not the bag is empty
 
 #### Returns
 
-# class `BGCTools::GraphicExtensions` 
+# class `BGC::DataStructures::Generic::RingBuffer` 
+
+```
+class BGC::DataStructures::Generic::RingBuffer
+  : public ICollection< T >
+```  
+
+Statically-sized ring buffer container.
+
+#### Parameters
+* `T`
+
+## Summary
+
+ Members                        | Descriptions                                
+--------------------------------|---------------------------------------------
+`public inline  `[`RingBuffer`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_ring_buffer_1a9da41afc28c2030a03b31bee89af2450)`(int bufferSize)` | Construct an empty ring buffer supporting bufferSize elements
+`public inline  `[`RingBuffer`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_ring_buffer_1ab1983252e354be69165b08b00761c485)`(`[`ICollection`](#class_i_collection)`< T > values,int bufferSize)` | Copy the list into a new buffer, optionally specify size.
+`public inline void `[`Push`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_ring_buffer_1a4ca1456bd2ee2c95bcfdc241ab56e1a8)`(T newValue)` | Add newValue to the end of the ringbuffer. Replaces the oldest member if at capacity.
+`public inline void `[`Add`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_ring_buffer_1ad52a2f74e4bef4b8e36453904e89a15e)`(T newValue)` | Add newValue to the end of the ringbuffer. Replaces the oldest member if at capacity.
+`public inline void `[`Clear`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_ring_buffer_1a6acd19d7890f35d8d83ad4ecd818cf3a)`()` | Clear the current items in the ring buffer. Doesn't resize or release buffer memory. Does release item handles.
+`public inline bool `[`Contains`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_ring_buffer_1a0b3c2f5d5e9e2a7d6d7ef55eed41a219)`(T value)` | Query the list for the argument value.
+`public inline int `[`GetIndex`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_ring_buffer_1a28db4f67f1ccad0719310d70e9258349)`(T value)` | Get the index of the argument value if it's present. Otherwise returns -1.
+`public inline bool `[`Remove`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_ring_buffer_1a4440ae854c6b2eb422d2818cd7e7a60b)`(T value)` | Removes the first element matching the argument value, if present, returns whether a value was removed.
+`public inline void `[`RemoveAt`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_ring_buffer_1a1599cf36708d9d4c7b679944f7f68f27)`(int index)` | Removes the item at index.
+`public inline T `[`Pop`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_ring_buffer_1a3503274ebfce37bf00735733725ec9f4)`()` | Removes and returns the item at the head (the newest).
+`public inline T `[`PopBack`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_ring_buffer_1a773f1edce239db1d8a1461d510388f83)`()` | Removes and returns the item at the tail (the oldest).
+`public inline int `[`CountElement`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_ring_buffer_1adf4a8e37a0933f5ac375c9ee19316c1e)`(T value)` | Returns the number of elements whose value match the argument.
+`public inline void `[`CopyTo`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_ring_buffer_1ad2d63662375f7d2faa6cc71189173f45)`(T[] dest,int destIndex)` | Copy the list to the dest array, using the destIndex as an offset to the destination.
+`public inline void `[`Resize`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_ring_buffer_1ab2e6f7439571d449480d3efa63f94a83)`(int bufferSize)` | Resize the buffer of this list to support bufferSize elements.
+`public inline `[`RingBufferEnum`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_ring_buffer_enum)`< T > `[`GetRingEnumerator`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_ring_buffer_1a681b742d7e11fee5378a7bee41d64201)`()` | 
+`public inline `[`IEnumerator`](#class_i_enumerator)`< T > `[`GetEnumerator`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_ring_buffer_1a76e38603e1106f9d532cc4f28b6a8256)`()` | 
+
+## Members
+
+#### `public inline  `[`RingBuffer`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_ring_buffer_1a9da41afc28c2030a03b31bee89af2450)`(int bufferSize)` 
+
+Construct an empty ring buffer supporting bufferSize elements
+
+#### Parameters
+* `bufferSize`
+
+#### `public inline  `[`RingBuffer`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_ring_buffer_1ab1983252e354be69165b08b00761c485)`(`[`ICollection`](#class_i_collection)`< T > values,int bufferSize)` 
+
+Copy the list into a new buffer, optionally specify size.
+
+#### Parameters
+* `values` 
+* `bufferSize`
+
+#### `public inline void `[`Push`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_ring_buffer_1a4ca1456bd2ee2c95bcfdc241ab56e1a8)`(T newValue)` 
+
+Add newValue to the end of the ringbuffer. Replaces the oldest member if at capacity.
+
+#### Parameters
+* `newValue`
+
+#### `public inline void `[`Add`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_ring_buffer_1ad52a2f74e4bef4b8e36453904e89a15e)`(T newValue)` 
+
+Add newValue to the end of the ringbuffer. Replaces the oldest member if at capacity.
+
+#### Parameters
+* `newValue`
+
+#### `public inline void `[`Clear`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_ring_buffer_1a6acd19d7890f35d8d83ad4ecd818cf3a)`()` 
+
+Clear the current items in the ring buffer. Doesn't resize or release buffer memory. Does release item handles.
+
+#### `public inline bool `[`Contains`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_ring_buffer_1a0b3c2f5d5e9e2a7d6d7ef55eed41a219)`(T value)` 
+
+Query the list for the argument value.
+
+#### Parameters
+* `value` 
+
+#### Returns
+
+#### `public inline int `[`GetIndex`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_ring_buffer_1a28db4f67f1ccad0719310d70e9258349)`(T value)` 
+
+Get the index of the argument value if it's present. Otherwise returns -1.
+
+#### Parameters
+* `value` 
+
+#### Returns
+
+#### `public inline bool `[`Remove`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_ring_buffer_1a4440ae854c6b2eb422d2818cd7e7a60b)`(T value)` 
+
+Removes the first element matching the argument value, if present, returns whether a value was removed.
+
+#### Parameters
+* `value` 
+
+#### Returns
+
+#### `public inline void `[`RemoveAt`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_ring_buffer_1a1599cf36708d9d4c7b679944f7f68f27)`(int index)` 
+
+Removes the item at index.
+
+#### Parameters
+* `index` 
+
+#### Parameters
+* `IndexOutOfRangeException` Throws System.IndexOutOfRangeException if the index exceeds the available count.
+
+#### `public inline T `[`Pop`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_ring_buffer_1a3503274ebfce37bf00735733725ec9f4)`()` 
+
+Removes and returns the item at the head (the newest).
+
+#### Returns
+
+#### `public inline T `[`PopBack`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_ring_buffer_1a773f1edce239db1d8a1461d510388f83)`()` 
+
+Removes and returns the item at the tail (the oldest).
+
+#### Returns
+
+#### `public inline int `[`CountElement`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_ring_buffer_1adf4a8e37a0933f5ac375c9ee19316c1e)`(T value)` 
+
+Returns the number of elements whose value match the argument.
+
+#### Parameters
+* `value` 
+
+#### Returns
+
+#### `public inline void `[`CopyTo`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_ring_buffer_1ad2d63662375f7d2faa6cc71189173f45)`(T[] dest,int destIndex)` 
+
+Copy the list to the dest array, using the destIndex as an offset to the destination.
+
+#### Parameters
+* `dest` 
+* `destIndex`
+
+#### `public inline void `[`Resize`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_ring_buffer_1ab2e6f7439571d449480d3efa63f94a83)`(int bufferSize)` 
+
+Resize the buffer of this list to support bufferSize elements.
+
+#### Parameters
+* `bufferSize`
+
+#### `public inline `[`RingBufferEnum`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_ring_buffer_enum)`< T > `[`GetRingEnumerator`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_ring_buffer_1a681b742d7e11fee5378a7bee41d64201)`()` 
+
+#### `public inline `[`IEnumerator`](#class_i_enumerator)`< T > `[`GetEnumerator`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_ring_buffer_1a76e38603e1106f9d532cc4f28b6a8256)`()` 
+
+# class `BGC::DataStructures::Generic::RingBufferEnum` 
+
+```
+class BGC::DataStructures::Generic::RingBufferEnum
+  : public IEnumerator< T >
+```  
+
+[RingBuffer](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_ring_buffer) Enumerator class to enable proper list navigation.
+
+#### Parameters
+* `T`
+
+## Summary
+
+ Members                        | Descriptions                                
+--------------------------------|---------------------------------------------
+`public T[] `[`values`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_ring_buffer_enum_1aced3719f973c32a92dd47c99a314312c) | 
+`public int `[`availableCount`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_ring_buffer_enum_1a39e54d8d230f009cb5be9b483e482e64) | 
+`public int `[`headIndex`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_ring_buffer_enum_1a3570ac7440463ae0d11079205f9117d8) | 
+`public inline  `[`RingBufferEnum`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_ring_buffer_enum_1ab706f72efd0b06904803b1f207c34e95)`(T[] values,int availableCount,int headIndex)` | 
+`public inline bool `[`MoveNext`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_ring_buffer_enum_1a3010ce95836593eb2e46ae096c58a01b)`()` | 
+`public inline void `[`Reset`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_ring_buffer_enum_1a0523d09b74bc1671836b05f9614c003e)`()` | 
+
+## Members
+
+#### `public T[] `[`values`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_ring_buffer_enum_1aced3719f973c32a92dd47c99a314312c) 
+
+#### `public int `[`availableCount`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_ring_buffer_enum_1a39e54d8d230f009cb5be9b483e482e64) 
+
+#### `public int `[`headIndex`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_ring_buffer_enum_1a3570ac7440463ae0d11079205f9117d8) 
+
+#### `public inline  `[`RingBufferEnum`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_ring_buffer_enum_1ab706f72efd0b06904803b1f207c34e95)`(T[] values,int availableCount,int headIndex)` 
+
+#### `public inline bool `[`MoveNext`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_ring_buffer_enum_1a3010ce95836593eb2e46ae096c58a01b)`()` 
+
+#### `public inline void `[`Reset`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_ring_buffer_enum_1a0523d09b74bc1671836b05f9614c003e)`()` 
+
+# namespace `BGC::Extensions` 
+
+## Summary
+
+ Members                        | Descriptions                                
+--------------------------------|---------------------------------------------
+`class `[`BGC::Extensions::ArrayExtensions`](#class_b_g_c_1_1_extensions_1_1_array_extensions) | 
+`class `[`BGC::Extensions::GraphicExtensions`](#class_b_g_c_1_1_extensions_1_1_graphic_extensions) | Set of extensions to image that allow for easy modification of the image's color.
+`class `[`BGC::Extensions::ListExtension`](#class_b_g_c_1_1_extensions_1_1_list_extension) | Set of extensions for a list for easier use of ILists
+`class `[`BGC::Extensions::Vector2Extension`](#class_b_g_c_1_1_extensions_1_1_vector2_extension) | Set of extensions for unity data structure Vector2
+
+# class `BGC::Extensions::ArrayExtensions` 
+
+## Summary
+
+ Members                        | Descriptions                                
+--------------------------------|---------------------------------------------
+
+## Members
+
+# class `BGC::Extensions::GraphicExtensions` 
 
 Set of extensions to image that allow for easy modification of the image's color.
 
@@ -186,9 +382,55 @@ Set of extensions to image that allow for easy modification of the image's color
 
 ## Members
 
-# class `BGCTools::ListExtension` 
+# class `BGC::Extensions::ListExtension` 
 
 Set of extensions for a list for easier use of ILists
+
+## Summary
+
+ Members                        | Descriptions                                
+--------------------------------|---------------------------------------------
+
+## Members
+
+# class `BGC::Extensions::Vector2Extension` 
+
+Set of extensions for unity data structure Vector2
+
+## Summary
+
+ Members                        | Descriptions                                
+--------------------------------|---------------------------------------------
+
+## Members
+
+# namespace `BGC::Utility` 
+
+## Summary
+
+ Members                        | Descriptions                                
+--------------------------------|---------------------------------------------
+`class `[`BGC::Utility::EnumUtility`](#class_b_g_c_1_1_utility_1_1_enum_utility) | 
+
+# class `BGC::Utility::EnumUtility` 
+
+## Summary
+
+ Members                        | Descriptions                                
+--------------------------------|---------------------------------------------
+
+## Members
+
+# class `ICollection` 
+
+## Summary
+
+ Members                        | Descriptions                                
+--------------------------------|---------------------------------------------
+
+## Members
+
+# class `IEnumerator` 
 
 ## Summary
 
