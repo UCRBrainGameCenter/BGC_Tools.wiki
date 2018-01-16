@@ -30,6 +30,7 @@
 `namespace `[`BGC::DataStructures::Generic`](#namespace_b_g_c_1_1_data_structures_1_1_generic) | 
 `namespace `[`BGC::Extensions`](#namespace_b_g_c_1_1_extensions) | 
 `namespace `[`BGC::Utility`](#namespace_b_g_c_1_1_utility) | 
+`namespace `[`BGC::Utility::Math`](#namespace_b_g_c_1_1_utility_1_1_math) | 
 `class `[`ICollection`](#class_i_collection) | 
 `class `[`IEnumerator`](#class_i_enumerator) | 
 
@@ -98,6 +99,7 @@ Register handlers
 `class `[`BGC::DataStructures::Generic::Bag`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_bag) | Implementation of bag data structure. Refer to [https://algs4.cs.princeton.edu/13stacks/](https://algs4.cs.princeton.edu/13stacks/) for notes on how it suspposed to function and how this class can be improved
 `class `[`BGC::DataStructures::Generic::RingBuffer`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_ring_buffer) | Statically-sized ring buffer container.
 `class `[`BGC::DataStructures::Generic::RingBufferEnum`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_ring_buffer_enum) | [RingBuffer](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_ring_buffer) Enumerator class to enable proper list navigation.
+`struct `[`BGC::DataStructures::Generic::Node`](#struct_b_g_c_1_1_data_structures_1_1_generic_1_1_node) | [Generic](#namespace_b_g_c_1_1_data_structures_1_1_generic)[Node](#struct_b_g_c_1_1_data_structures_1_1_generic_1_1_node) for generating tree structure
 
 # class `BGC::DataStructures::Generic::Bag` 
 
@@ -119,6 +121,7 @@ Implementation of bag data structure. Refer to [https://algs4.cs.princeton.edu/1
 `public inline void `[`Reset`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_bag_1aaad99f592251ea3e692bc09a299bacda)`()` | Rese tbag to have entire clean list
 `public inline T `[`Pull`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_bag_1a973ad83603b8b21066784f14e3696c69)`(bool autoReset)` | Pull from the bag and reset if autoreset is set to true else receive default value.
 `public inline bool `[`IsEmpty`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_bag_1a4e9669d7074b3ae11330283c7feee630)`()` | Returns whether or not the bag is empty
+`public inline void `[`EmptyBag`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_bag_1aa13f3e9b86dd9d3f28ef31ae2eec406d)`()` | Empty the cleanlist so the bag will be empty.
 
 ## Members
 
@@ -168,6 +171,10 @@ Pull from the bag and reset if autoreset is set to true else receive default val
 Returns whether or not the bag is empty
 
 #### Returns
+
+#### `public inline void `[`EmptyBag`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_bag_1aa13f3e9b86dd9d3f28ef31ae2eec406d)`()` 
+
+Empty the cleanlist so the bag will be empty.
 
 # class `BGC::DataStructures::Generic::RingBuffer` 
 
@@ -351,6 +358,54 @@ class BGC::DataStructures::Generic::RingBufferEnum
 
 #### `public inline void `[`Reset`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_ring_buffer_enum_1a0523d09b74bc1671836b05f9614c003e)`()` 
 
+# struct `BGC::DataStructures::Generic::Node` 
+
+[Generic](#namespace_b_g_c_1_1_data_structures_1_1_generic)[Node](#struct_b_g_c_1_1_data_structures_1_1_generic_1_1_node) for generating tree structure
+
+> Todo: : adding some functions to make this easier to use would be ideal 
+
+#### Parameters
+* `T`
+
+## Summary
+
+ Members                        | Descriptions                                
+--------------------------------|---------------------------------------------
+`public T `[`Value`](#struct_b_g_c_1_1_data_structures_1_1_generic_1_1_node_1ae14312160354d6aca38e1894ec2d28d4) | 
+`public List< `[`Node`](#struct_b_g_c_1_1_data_structures_1_1_generic_1_1_node)`< T > > `[`Children`](#struct_b_g_c_1_1_data_structures_1_1_generic_1_1_node_1ab1145124faa5fa1e52e4e4ae0572bf70) | 
+`public inline  `[`Node`](#struct_b_g_c_1_1_data_structures_1_1_generic_1_1_node_1a2e205517ed1fe59ef7578910e590afa7)`(T value)` | Construct a node with no children
+`public inline  `[`Node`](#struct_b_g_c_1_1_data_structures_1_1_generic_1_1_node_1a5f91d15b2b003718cf92d49cb426aedc)`(T value,List< `[`Node`](#struct_b_g_c_1_1_data_structures_1_1_generic_1_1_node)`< T >> children)` | Construct a node with a list of children
+`public inline  `[`Node`](#struct_b_g_c_1_1_data_structures_1_1_generic_1_1_node_1adb2404ebfd2bd65714bbfeadf1e8e48e)`(T value,`[`Node`](#struct_b_g_c_1_1_data_structures_1_1_generic_1_1_node)`< T >[] children)` | Construct a node with an array of children
+
+## Members
+
+#### `public T `[`Value`](#struct_b_g_c_1_1_data_structures_1_1_generic_1_1_node_1ae14312160354d6aca38e1894ec2d28d4) 
+
+#### `public List< `[`Node`](#struct_b_g_c_1_1_data_structures_1_1_generic_1_1_node)`< T > > `[`Children`](#struct_b_g_c_1_1_data_structures_1_1_generic_1_1_node_1ab1145124faa5fa1e52e4e4ae0572bf70) 
+
+#### `public inline  `[`Node`](#struct_b_g_c_1_1_data_structures_1_1_generic_1_1_node_1a2e205517ed1fe59ef7578910e590afa7)`(T value)` 
+
+Construct a node with no children
+
+#### Parameters
+* `value`
+
+#### `public inline  `[`Node`](#struct_b_g_c_1_1_data_structures_1_1_generic_1_1_node_1a5f91d15b2b003718cf92d49cb426aedc)`(T value,List< `[`Node`](#struct_b_g_c_1_1_data_structures_1_1_generic_1_1_node)`< T >> children)` 
+
+Construct a node with a list of children
+
+#### Parameters
+* `value` 
+* `children`
+
+#### `public inline  `[`Node`](#struct_b_g_c_1_1_data_structures_1_1_generic_1_1_node_1adb2404ebfd2bd65714bbfeadf1e8e48e)`(T value,`[`Node`](#struct_b_g_c_1_1_data_structures_1_1_generic_1_1_node)`< T >[] children)` 
+
+Construct a node with an array of children
+
+#### Parameters
+* `value` 
+* `children`
+
 # namespace `BGC::Extensions` 
 
 ## Summary
@@ -413,6 +468,33 @@ Set of extensions for unity data structure Vector2
 `class `[`BGC::Utility::EnumUtility`](#class_b_g_c_1_1_utility_1_1_enum_utility) | 
 
 # class `BGC::Utility::EnumUtility` 
+
+## Summary
+
+ Members                        | Descriptions                                
+--------------------------------|---------------------------------------------
+
+## Members
+
+# namespace `BGC::Utility::Math` 
+
+## Summary
+
+ Members                        | Descriptions                                
+--------------------------------|---------------------------------------------
+`class `[`BGC::Utility::Math::Combinatorics`](#class_b_g_c_1_1_utility_1_1_math_1_1_combinatorics) | 
+`class `[`BGC::Utility::Math::Probability`](#class_b_g_c_1_1_utility_1_1_math_1_1_probability) | 
+
+# class `BGC::Utility::Math::Combinatorics` 
+
+## Summary
+
+ Members                        | Descriptions                                
+--------------------------------|---------------------------------------------
+
+## Members
+
+# class `BGC::Utility::Math::Probability` 
 
 ## Summary
 
