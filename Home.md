@@ -2,6 +2,8 @@
 
  Members                        | Descriptions                                
 --------------------------------|---------------------------------------------
+`public The MIT `[`License`](#_l_i_c_e_n_s_e_8txt_1a8df284531fa4e8c4832111d161b918e2)`(MIT)`            | 
+`public The MIT free of to any person obtaining a `[`copy`](#_l_i_c_e_n_s_e_8txt_1aff1d4c6b756ebf691fa44a0904f68658)` of this software and associated documentation `[`files`](#_l_i_c_e_n_s_e_8txt_1abdb4f4971cf029244bb81834ee9b393d)`(the"Software")`            | 
 `public function `[`toggleVisibility`](#dynsections_8js_1a1922c462474df7dfd18741c961d59a25)`(linkObj)`            | 
 `public function `[`updateStripes`](#dynsections_8js_1a8f7493ad859d4fbf2523917511ee7177)`()`            | 
 `public function `[`toggleLevel`](#dynsections_8js_1a19f577cc1ba571396a85bb1f48bf4df2)`(level)`            | 
@@ -29,13 +31,31 @@
 `public function `[`init`](#svgpan_8js_1a898016c74bec720a57cce798a2ed4ee2)`(evt)`            | Register handlers
 `namespace `[`BGC::DataStructures::Generic`](#namespace_b_g_c_1_1_data_structures_1_1_generic) | 
 `namespace `[`BGC::Extensions`](#namespace_b_g_c_1_1_extensions) | 
+`namespace `[`BGC::IO`](#namespace_b_g_c_1_1_i_o) | 
 `namespace `[`BGC::Utility`](#namespace_b_g_c_1_1_utility) | 
+`namespace `[`BGC::Utility::Inspector`](#namespace_b_g_c_1_1_utility_1_1_inspector) | 
 `namespace `[`BGC::Utility::Math`](#namespace_b_g_c_1_1_utility_1_1_math) | 
+`namespace `[`LightJson`](#namespace_light_json) | 
+`namespace `[`LightJson::Serialization`](#namespace_light_json_1_1_serialization) | 
+`class `[`Conversion`](#class_conversion) | 
+`class `[`Exception`](#class_exception) | 
 `class `[`ICollection`](#class_i_collection) | 
+`class `[`IDisposable`](#class_i_disposable) | 
+`class `[`IEnumerable`](#class_i_enumerable) | 
+`class `[`IEnumerable< KeyValuePair< string, JsonValue >>`](#class_i_enumerable_3_01_key_value_pair_3_01string_00_01_json_value_01_4_4) | 
 `class `[`IEnumerator`](#class_i_enumerator) | 
+`class `[`LightJson::JsonArray::JsonArrayDebugView`](#class_light_json_1_1_json_array_1_1_json_array_debug_view) | 
+`class `[`LightJson::JsonObject::JsonObjectDebugView`](#class_light_json_1_1_json_object_1_1_json_object_debug_view) | 
+`class `[`LightJson::JsonValue::JsonValueDebugView`](#class_light_json_1_1_json_value_1_1_json_value_debug_view) | 
+`class `[`LightJson::JsonObject::JsonObjectDebugView::KeyValuePair`](#class_light_json_1_1_json_object_1_1_json_object_debug_view_1_1_key_value_pair) | 
 `class `[`MonoBehaviour`](#class_mono_behaviour) | 
+`class `[`PropertyAttribute`](#class_property_attribute) | 
 
 ## Members
+
+#### `public The MIT `[`License`](#_l_i_c_e_n_s_e_8txt_1a8df284531fa4e8c4832111d161b918e2)`(MIT)` 
+
+#### `public The MIT free of to any person obtaining a `[`copy`](#_l_i_c_e_n_s_e_8txt_1aff1d4c6b756ebf691fa44a0904f68658)` of this software and associated documentation `[`files`](#_l_i_c_e_n_s_e_8txt_1abdb4f4971cf029244bb81834ee9b393d)`(the"Software")` 
 
 #### `public function `[`toggleVisibility`](#dynsections_8js_1a1922c462474df7dfd18741c961d59a25)`(linkObj)` 
 
@@ -415,6 +435,7 @@ Construct a node with an array of children
 --------------------------------|---------------------------------------------
 `class `[`BGC::Extensions::ArrayExtensions`](#class_b_g_c_1_1_extensions_1_1_array_extensions) | 
 `class `[`BGC::Extensions::GraphicExtensions`](#class_b_g_c_1_1_extensions_1_1_graphic_extensions) | Set of extensions to image that allow for easy modification of the image's color.
+`class `[`BGC::Extensions::JsonExtensions`](#class_b_g_c_1_1_extensions_1_1_json_extensions) | 
 `class `[`BGC::Extensions::ListExtension`](#class_b_g_c_1_1_extensions_1_1_list_extension) | Set of extensions for a list for easier use of ILists
 `class `[`BGC::Extensions::Vector2Extension`](#class_b_g_c_1_1_extensions_1_1_vector2_extension) | Set of extensions for unity data structure Vector2
 
@@ -430,6 +451,15 @@ Construct a node with an array of children
 # class `BGC::Extensions::GraphicExtensions` 
 
 Set of extensions to image that allow for easy modification of the image's color.
+
+## Summary
+
+ Members                        | Descriptions                                
+--------------------------------|---------------------------------------------
+
+## Members
+
+# class `BGC::Extensions::JsonExtensions` 
 
 ## Summary
 
@@ -459,6 +489,45 @@ Set of extensions for unity data structure Vector2
 --------------------------------|---------------------------------------------
 
 ## Members
+
+# namespace `BGC::IO` 
+
+## Summary
+
+ Members                        | Descriptions                                
+--------------------------------|---------------------------------------------
+`class `[`BGC::IO::DataManagement`](#class_b_g_c_1_1_i_o_1_1_data_management) | 
+`class `[`BGC::IO::FileExtensions`](#class_b_g_c_1_1_i_o_1_1_file_extensions) | 
+
+# class `BGC::IO::DataManagement` 
+
+## Summary
+
+ Members                        | Descriptions                                
+--------------------------------|---------------------------------------------
+
+## Members
+
+# class `BGC::IO::FileExtensions` 
+
+## Summary
+
+ Members                        | Descriptions                                
+--------------------------------|---------------------------------------------
+`public const string `[`JSON`](#class_b_g_c_1_1_i_o_1_1_file_extensions_1ace98f935e29aedccf39b8153441c7264) | 
+`public const string `[`CSV`](#class_b_g_c_1_1_i_o_1_1_file_extensions_1a822d8f05b5b588d45a2b90236d2876b3) | 
+`public const string `[`XML`](#class_b_g_c_1_1_i_o_1_1_file_extensions_1a4297a3c71675197f30f54e432175dabb) | 
+`public const string `[`BGC`](#class_b_g_c_1_1_i_o_1_1_file_extensions_1abec966fc1936e2ad22be61407425888c) | 
+
+## Members
+
+#### `public const string `[`JSON`](#class_b_g_c_1_1_i_o_1_1_file_extensions_1ace98f935e29aedccf39b8153441c7264) 
+
+#### `public const string `[`CSV`](#class_b_g_c_1_1_i_o_1_1_file_extensions_1a822d8f05b5b588d45a2b90236d2876b3) 
+
+#### `public const string `[`XML`](#class_b_g_c_1_1_i_o_1_1_file_extensions_1a4297a3c71675197f30f54e432175dabb) 
+
+#### `public const string `[`BGC`](#class_b_g_c_1_1_i_o_1_1_file_extensions_1abec966fc1936e2ad22be61407425888c) 
 
 # namespace `BGC::Utility` 
 
@@ -494,6 +563,28 @@ class BGC::Utility::EmptyMonobehaviour
 ## Members
 
 # class `BGC::Utility::EnumUtility` 
+
+## Summary
+
+ Members                        | Descriptions                                
+--------------------------------|---------------------------------------------
+
+## Members
+
+# namespace `BGC::Utility::Inspector` 
+
+## Summary
+
+ Members                        | Descriptions                                
+--------------------------------|---------------------------------------------
+`class `[`BGC::Utility::Inspector::ReadOnlyAttribute`](#class_b_g_c_1_1_utility_1_1_inspector_1_1_read_only_attribute) | 
+
+# class `BGC::Utility::Inspector::ReadOnlyAttribute` 
+
+```
+class BGC::Utility::Inspector::ReadOnlyAttribute
+  : public PropertyAttribute
+```  
 
 ## Summary
 
@@ -539,7 +630,621 @@ class BGC::Utility::EmptyMonobehaviour
 
 ## Members
 
+# namespace `LightJson` 
+
+## Summary
+
+ Members                        | Descriptions                                
+--------------------------------|---------------------------------------------
+`enum `[`JsonValueType`](#namespace_light_json_1a4c881ff1639e6c95644e020503380072)            | Enumerates the types of Json values.
+`class `[`LightJson::JsonArray`](#class_light_json_1_1_json_array) | Represents an ordered collection of JsonValues.
+`class `[`LightJson::JsonObject`](#class_light_json_1_1_json_object) | Represents a key-value pair collection of [JsonValue](#struct_light_json_1_1_json_value) objects.
+`struct `[`LightJson::JsonValue`](#struct_light_json_1_1_json_value) | A wrapper object that contains a valid JSON value.
+
+## Members
+
+#### `enum `[`JsonValueType`](#namespace_light_json_1a4c881ff1639e6c95644e020503380072) 
+
+ Values                         | Descriptions                                
+--------------------------------|---------------------------------------------
+Null            | A null value.
+Boolean            | A boolean value.
+Number            | A number value.
+String            | A string value.
+Object            | An object value.
+Array            | An array value.
+
+Enumerates the types of Json values.
+
+# class `LightJson::JsonArray` 
+
+```
+class LightJson::JsonArray
+  : public IEnumerable< JsonValue >
+```  
+
+Represents an ordered collection of JsonValues.
+
+## Summary
+
+ Members                        | Descriptions                                
+--------------------------------|---------------------------------------------
+`public inline  `[`JsonArray`](#class_light_json_1_1_json_array_1ae32cc8acdd9b2c41d329d686e2b19c8b)`()` | Initializes a new instance of [JsonArray](#class_light_json_1_1_json_array).
+`public inline  `[`JsonArray`](#class_light_json_1_1_json_array_1ae0f33f8a6a3935079ea82a0279db034d)`(params `[`JsonValue`](#struct_light_json_1_1_json_value)` values)` | Initializes a new instance of [JsonArray](#class_light_json_1_1_json_array), adding the given values to the collection.
+`public inline `[`JsonArray`](#class_light_json_1_1_json_array)` `[`Add`](#class_light_json_1_1_json_array_1a4fec00492075faec359adfd0516079f6)`(`[`JsonValue`](#struct_light_json_1_1_json_value)` value)` | Adds the given value to this collection.
+`public inline `[`JsonArray`](#class_light_json_1_1_json_array)` `[`Insert`](#class_light_json_1_1_json_array_1a827b534730281f6ca23030f8905816ed)`(int index,`[`JsonValue`](#struct_light_json_1_1_json_value)` value)` | Inserts the given value at the given index in this collection.
+`public inline `[`JsonArray`](#class_light_json_1_1_json_array)` `[`Remove`](#class_light_json_1_1_json_array_1a8d7975b6ec154d649b811e712821df30)`(int index)` | Removes the value at the given index.
+`public inline `[`JsonArray`](#class_light_json_1_1_json_array)` `[`Clear`](#class_light_json_1_1_json_array_1a06619d5afcf780f16fef53a111990873)`()` | Clears the contents of this collection.
+`public inline bool `[`Contains`](#class_light_json_1_1_json_array_1aa5afbb6901cf3a3c510308bbd4ebff53)`(`[`JsonValue`](#struct_light_json_1_1_json_value)` item)` | Determines whether the given item is in the [JsonArray](#class_light_json_1_1_json_array).
+`public inline int `[`IndexOf`](#class_light_json_1_1_json_array_1ae249097cc6b9fbbf75820a38fe64f013)`(`[`JsonValue`](#struct_light_json_1_1_json_value)` item)` | Determines the index of the given item in this [JsonArray](#class_light_json_1_1_json_array).
+`public inline `[`IEnumerator](#class_i_enumerator)< [JsonValue`](#struct_light_json_1_1_json_value)` > `[`GetEnumerator`](#class_light_json_1_1_json_array_1ae19f189aac5c20140f0e062950a3d452)`()` | Returns an enumerator that iterates through the collection.
+`public inline override string `[`ToString`](#class_light_json_1_1_json_array_1a9a9f767d21d0bb473cdc85a633fbfa24)`()` | Returns a JSON string representing the state of the array.
+`public inline string `[`ToString`](#class_light_json_1_1_json_array_1a52b674abdd7bb49d7614d0c81405e650)`(bool pretty)` | Returns a JSON string representing the state of the array.
+
+## Members
+
+#### `public inline  `[`JsonArray`](#class_light_json_1_1_json_array_1ae32cc8acdd9b2c41d329d686e2b19c8b)`()` 
+
+Initializes a new instance of [JsonArray](#class_light_json_1_1_json_array).
+
+#### `public inline  `[`JsonArray`](#class_light_json_1_1_json_array_1ae0f33f8a6a3935079ea82a0279db034d)`(params `[`JsonValue`](#struct_light_json_1_1_json_value)` values)` 
+
+Initializes a new instance of [JsonArray](#class_light_json_1_1_json_array), adding the given values to the collection.
+
+#### Parameters
+* `values` The values to be added to this collection.
+
+#### `public inline `[`JsonArray`](#class_light_json_1_1_json_array)` `[`Add`](#class_light_json_1_1_json_array_1a4fec00492075faec359adfd0516079f6)`(`[`JsonValue`](#struct_light_json_1_1_json_value)` value)` 
+
+Adds the given value to this collection.
+
+#### Parameters
+* `value` The value to be added.
+
+#### Returns
+Returns this collection.
+
+#### `public inline `[`JsonArray`](#class_light_json_1_1_json_array)` `[`Insert`](#class_light_json_1_1_json_array_1a827b534730281f6ca23030f8905816ed)`(int index,`[`JsonValue`](#struct_light_json_1_1_json_value)` value)` 
+
+Inserts the given value at the given index in this collection.
+
+#### Parameters
+* `index` The index where the given value will be inserted.
+
+* `value` The value to be inserted into this collection.
+
+#### Returns
+Returns this collection.
+
+#### `public inline `[`JsonArray`](#class_light_json_1_1_json_array)` `[`Remove`](#class_light_json_1_1_json_array_1a8d7975b6ec154d649b811e712821df30)`(int index)` 
+
+Removes the value at the given index.
+
+#### Parameters
+* `index` The index of the value to be removed.
+
+#### Returns
+Return this collection.
+
+#### `public inline `[`JsonArray`](#class_light_json_1_1_json_array)` `[`Clear`](#class_light_json_1_1_json_array_1a06619d5afcf780f16fef53a111990873)`()` 
+
+Clears the contents of this collection.
+
+#### Returns
+Returns this collection.
+
+#### `public inline bool `[`Contains`](#class_light_json_1_1_json_array_1aa5afbb6901cf3a3c510308bbd4ebff53)`(`[`JsonValue`](#struct_light_json_1_1_json_value)` item)` 
+
+Determines whether the given item is in the [JsonArray](#class_light_json_1_1_json_array).
+
+#### Parameters
+* `item` The item to locate in the [JsonArray](#class_light_json_1_1_json_array).
+
+#### Returns
+Returns true if the item is found; otherwise, false.
+
+#### `public inline int `[`IndexOf`](#class_light_json_1_1_json_array_1ae249097cc6b9fbbf75820a38fe64f013)`(`[`JsonValue`](#struct_light_json_1_1_json_value)` item)` 
+
+Determines the index of the given item in this [JsonArray](#class_light_json_1_1_json_array).
+
+#### Parameters
+* `item` The item to locate in this [JsonArray](#class_light_json_1_1_json_array).
+
+#### Returns
+The index of the item, if found. Otherwise, returns -1.
+
+#### `public inline `[`IEnumerator](#class_i_enumerator)< [JsonValue`](#struct_light_json_1_1_json_value)` > `[`GetEnumerator`](#class_light_json_1_1_json_array_1ae19f189aac5c20140f0e062950a3d452)`()` 
+
+Returns an enumerator that iterates through the collection.
+
+#### `public inline override string `[`ToString`](#class_light_json_1_1_json_array_1a9a9f767d21d0bb473cdc85a633fbfa24)`()` 
+
+Returns a JSON string representing the state of the array.
+
+The resulting string is safe to be inserted as is into dynamically generated JavaScript or JSON code.
+
+#### `public inline string `[`ToString`](#class_light_json_1_1_json_array_1a52b674abdd7bb49d7614d0c81405e650)`(bool pretty)` 
+
+Returns a JSON string representing the state of the array.
+
+The resulting string is safe to be inserted as is into dynamically generated JavaScript or JSON code. 
+
+#### Parameters
+* `pretty` Indicates whether the resulting string should be formatted for human-readability.
+
+# class `LightJson::JsonObject` 
+
+```
+class LightJson::JsonObject
+  : public IEnumerable< KeyValuePair< string, JsonValue >>
+  : public IEnumerable< JsonValue >
+```  
+
+Represents a key-value pair collection of [JsonValue](#struct_light_json_1_1_json_value) objects.
+
+## Summary
+
+ Members                        | Descriptions                                
+--------------------------------|---------------------------------------------
+`public inline  `[`JsonObject`](#class_light_json_1_1_json_object_1a0f4040f98e3c158f4d58169ac20190b8)`()` | Initializes a new instance of [JsonObject](#class_light_json_1_1_json_object).
+`public inline `[`JsonObject`](#class_light_json_1_1_json_object)` `[`Add`](#class_light_json_1_1_json_object_1a6e1c73338d5bc119f44b49b15bbedd87)`(string key)` | Adds a key with a null value to this collection.
+`public inline `[`JsonObject`](#class_light_json_1_1_json_object)` `[`Add`](#class_light_json_1_1_json_object_1a2cc644324f2d54d1a6202e7ac76da2d9)`(string key,`[`JsonValue`](#struct_light_json_1_1_json_value)` value)` | Adds a value associated with a key to this collection.
+`public inline bool `[`Remove`](#class_light_json_1_1_json_object_1adc98c25e04ed78ace30c5eaf20f04100)`(string key)` | Removes a property with the given key.
+`public inline `[`JsonObject`](#class_light_json_1_1_json_object)` `[`Clear`](#class_light_json_1_1_json_object_1aa027f615ef98dca30da9cad244d6e5c9)`()` | Clears the contents of this collection.
+`public inline `[`JsonObject`](#class_light_json_1_1_json_object)` `[`Rename`](#class_light_json_1_1_json_object_1a8edbbc7db8b62b3790e48b88ed1fc199)`(string oldKey,string newKey)` | Changes the key of one of the items in the collection.
+`public inline bool `[`ContainsKey`](#class_light_json_1_1_json_object_1a5d89b8efa4d1c8671cdeccb0008597bd)`(string key)` | Determines whether this collection contains an item assosiated with the given key.
+`public inline bool `[`Contains`](#class_light_json_1_1_json_object_1a27dcb7437604de0852b649766d43632b)`(`[`JsonValue`](#struct_light_json_1_1_json_value)` value)` | Determines whether this collection contains the given [JsonValue](#struct_light_json_1_1_json_value).
+`public inline `[`IEnumerator](#class_i_enumerator)< KeyValuePair< string, [JsonValue`](#struct_light_json_1_1_json_value)` > > `[`GetEnumerator`](#class_light_json_1_1_json_object_1a4ca7bec1fea376aeedfec84d26a0dec3)`()` | Returns an enumerator that iterates through this collection.
+`public inline override string `[`ToString`](#class_light_json_1_1_json_object_1a6fb02c496d1126ea498b0061c0ec2ace)`()` | Returns a JSON string representing the state of the object.
+`public inline string `[`ToString`](#class_light_json_1_1_json_object_1adcccb374aa5613d37e71c86766b7ed74)`(bool pretty)` | Returns a JSON string representing the state of the object.
+
+## Members
+
+#### `public inline  `[`JsonObject`](#class_light_json_1_1_json_object_1a0f4040f98e3c158f4d58169ac20190b8)`()` 
+
+Initializes a new instance of [JsonObject](#class_light_json_1_1_json_object).
+
+#### `public inline `[`JsonObject`](#class_light_json_1_1_json_object)` `[`Add`](#class_light_json_1_1_json_object_1a6e1c73338d5bc119f44b49b15bbedd87)`(string key)` 
+
+Adds a key with a null value to this collection.
+
+#### Parameters
+* `key` The key of the property to be added.
+
+Returns this [JsonObject](#class_light_json_1_1_json_object).
+
+#### `public inline `[`JsonObject`](#class_light_json_1_1_json_object)` `[`Add`](#class_light_json_1_1_json_object_1a2cc644324f2d54d1a6202e7ac76da2d9)`(string key,`[`JsonValue`](#struct_light_json_1_1_json_value)` value)` 
+
+Adds a value associated with a key to this collection.
+
+#### Parameters
+* `key` The key of the property to be added.
+
+* `value` The value of the property to be added.
+
+#### Returns
+Returns this [JsonObject](#class_light_json_1_1_json_object).
+
+#### `public inline bool `[`Remove`](#class_light_json_1_1_json_object_1adc98c25e04ed78ace30c5eaf20f04100)`(string key)` 
+
+Removes a property with the given key.
+
+#### Parameters
+* `key` The key of the property to be removed.
+
+#### Returns
+Returns true if the given key is found and removed; otherwise, false.
+
+#### `public inline `[`JsonObject`](#class_light_json_1_1_json_object)` `[`Clear`](#class_light_json_1_1_json_object_1aa027f615ef98dca30da9cad244d6e5c9)`()` 
+
+Clears the contents of this collection.
+
+#### Returns
+Returns this [JsonObject](#class_light_json_1_1_json_object).
+
+#### `public inline `[`JsonObject`](#class_light_json_1_1_json_object)` `[`Rename`](#class_light_json_1_1_json_object_1a8edbbc7db8b62b3790e48b88ed1fc199)`(string oldKey,string newKey)` 
+
+Changes the key of one of the items in the collection.
+
+This method has no effects if the *oldKey* does not exists. If the *newKey* already exists, the value will be overwritten. 
+
+#### Parameters
+* `oldKey` The name of the key to be changed.
+
+* `newKey` The new name of the key.
+
+#### Returns
+Returns this [JsonObject](#class_light_json_1_1_json_object).
+
+#### `public inline bool `[`ContainsKey`](#class_light_json_1_1_json_object_1a5d89b8efa4d1c8671cdeccb0008597bd)`(string key)` 
+
+Determines whether this collection contains an item assosiated with the given key.
+
+#### Parameters
+* `key` The key to locate in this collection.
+
+#### Returns
+Returns true if the key is found; otherwise, false.
+
+#### `public inline bool `[`Contains`](#class_light_json_1_1_json_object_1a27dcb7437604de0852b649766d43632b)`(`[`JsonValue`](#struct_light_json_1_1_json_value)` value)` 
+
+Determines whether this collection contains the given [JsonValue](#struct_light_json_1_1_json_value).
+
+#### Parameters
+* `value` The value to locate in this collection.
+
+#### Returns
+Returns true if the value is found; otherwise, false.
+
+#### `public inline `[`IEnumerator](#class_i_enumerator)< KeyValuePair< string, [JsonValue`](#struct_light_json_1_1_json_value)` > > `[`GetEnumerator`](#class_light_json_1_1_json_object_1a4ca7bec1fea376aeedfec84d26a0dec3)`()` 
+
+Returns an enumerator that iterates through this collection.
+
+#### `public inline override string `[`ToString`](#class_light_json_1_1_json_object_1a6fb02c496d1126ea498b0061c0ec2ace)`()` 
+
+Returns a JSON string representing the state of the object.
+
+The resulting string is safe to be inserted as is into dynamically generated JavaScript or JSON code.
+
+#### `public inline string `[`ToString`](#class_light_json_1_1_json_object_1adcccb374aa5613d37e71c86766b7ed74)`(bool pretty)` 
+
+Returns a JSON string representing the state of the object.
+
+The resulting string is safe to be inserted as is into dynamically generated JavaScript or JSON code. 
+
+#### Parameters
+* `pretty` Indicates whether the resulting string should be formatted for human-readability.
+
+# struct `LightJson::JsonValue` 
+
+A wrapper object that contains a valid JSON value.
+
+## Summary
+
+ Members                        | Descriptions                                
+--------------------------------|---------------------------------------------
+`public inline  `[`JsonValue`](#struct_light_json_1_1_json_value_1afe1590a96226b96ffd244bda3abe9a36)`(bool? value)` | Initializes a new instance of the [JsonValue](#struct_light_json_1_1_json_value) struct, representing a Boolean value.
+`public inline  `[`JsonValue`](#struct_light_json_1_1_json_value_1ac924b9376a443c78ac623942da0c250f)`(double? value)` | Initializes a new instance of the [JsonValue](#struct_light_json_1_1_json_value) struct, representing a Number value.
+`public inline  `[`JsonValue`](#struct_light_json_1_1_json_value_1a416380937e88df42791a238c1d5aae96)`(string value)` | Initializes a new instance of the [JsonValue](#struct_light_json_1_1_json_value) struct, representing a String value.
+`public inline  `[`JsonValue`](#struct_light_json_1_1_json_value_1a35f0a45bca47f6152f05edabf214c9ae)`(`[`JsonObject`](#class_light_json_1_1_json_object)` value)` | Initializes a new instance of the [JsonValue](#struct_light_json_1_1_json_value) struct, representing a [JsonObject](#class_light_json_1_1_json_object).
+`public inline  `[`JsonValue`](#struct_light_json_1_1_json_value_1a13d54d60d670ab8b78334e71bb5e8bca)`(`[`JsonArray`](#class_light_json_1_1_json_array)` value)` | Initializes a new instance of the [JsonValue](#struct_light_json_1_1_json_value) struct, representing a Array reference value.
+`public inline override bool `[`Equals`](#struct_light_json_1_1_json_value_1abe1592e2bafd40680852ad64b995af5d)`(object obj)` | Returns a value indicating whether this [JsonValue](#struct_light_json_1_1_json_value) is equal to the given object.
+`public inline override int `[`GetHashCode`](#struct_light_json_1_1_json_value_1ae0e1b9ad76473a4c7a3524661c011987)`()` | Returns a hash code for this [JsonValue](#struct_light_json_1_1_json_value).
+`public inline override string `[`ToString`](#struct_light_json_1_1_json_value_1a168567e4dc7688f0bffab2e5382f47b5)`()` | Returns a JSON string representing the state of the object.
+`public inline string `[`ToString`](#struct_light_json_1_1_json_value_1a2c3d9d9e761c81a87e7c5618f7cd28e4)`(bool pretty)` | Returns a JSON string representing the state of the object.
+
+## Members
+
+#### `public inline  `[`JsonValue`](#struct_light_json_1_1_json_value_1afe1590a96226b96ffd244bda3abe9a36)`(bool? value)` 
+
+Initializes a new instance of the [JsonValue](#struct_light_json_1_1_json_value) struct, representing a Boolean value.
+
+#### Parameters
+* `value` The value to be wrapped.
+
+#### `public inline  `[`JsonValue`](#struct_light_json_1_1_json_value_1ac924b9376a443c78ac623942da0c250f)`(double? value)` 
+
+Initializes a new instance of the [JsonValue](#struct_light_json_1_1_json_value) struct, representing a Number value.
+
+#### Parameters
+* `value` The value to be wrapped.
+
+#### `public inline  `[`JsonValue`](#struct_light_json_1_1_json_value_1a416380937e88df42791a238c1d5aae96)`(string value)` 
+
+Initializes a new instance of the [JsonValue](#struct_light_json_1_1_json_value) struct, representing a String value.
+
+#### Parameters
+* `value` The value to be wrapped.
+
+#### `public inline  `[`JsonValue`](#struct_light_json_1_1_json_value_1a35f0a45bca47f6152f05edabf214c9ae)`(`[`JsonObject`](#class_light_json_1_1_json_object)` value)` 
+
+Initializes a new instance of the [JsonValue](#struct_light_json_1_1_json_value) struct, representing a [JsonObject](#class_light_json_1_1_json_object).
+
+#### Parameters
+* `value` The value to be wrapped.
+
+#### `public inline  `[`JsonValue`](#struct_light_json_1_1_json_value_1a13d54d60d670ab8b78334e71bb5e8bca)`(`[`JsonArray`](#class_light_json_1_1_json_array)` value)` 
+
+Initializes a new instance of the [JsonValue](#struct_light_json_1_1_json_value) struct, representing a Array reference value.
+
+#### Parameters
+* `value` The value to be wrapped.
+
+#### `public inline override bool `[`Equals`](#struct_light_json_1_1_json_value_1abe1592e2bafd40680852ad64b995af5d)`(object obj)` 
+
+Returns a value indicating whether this [JsonValue](#struct_light_json_1_1_json_value) is equal to the given object.
+
+#### Parameters
+* `obj` The object to test.
+
+#### `public inline override int `[`GetHashCode`](#struct_light_json_1_1_json_value_1ae0e1b9ad76473a4c7a3524661c011987)`()` 
+
+Returns a hash code for this [JsonValue](#struct_light_json_1_1_json_value).
+
+#### `public inline override string `[`ToString`](#struct_light_json_1_1_json_value_1a168567e4dc7688f0bffab2e5382f47b5)`()` 
+
+Returns a JSON string representing the state of the object.
+
+The resulting string is safe to be inserted as is into dynamically generated JavaScript or JSON code.
+
+#### `public inline string `[`ToString`](#struct_light_json_1_1_json_value_1a2c3d9d9e761c81a87e7c5618f7cd28e4)`(bool pretty)` 
+
+Returns a JSON string representing the state of the object.
+
+The resulting string is safe to be inserted as is into dynamically generated JavaScript or JSON code. 
+
+#### Parameters
+* `pretty` Indicates whether the resulting string should be formatted for human-readability.
+
+# namespace `LightJson::Serialization` 
+
+## Summary
+
+ Members                        | Descriptions                                
+--------------------------------|---------------------------------------------
+`class `[`LightJson::Serialization::JsonParseException`](#class_light_json_1_1_serialization_1_1_json_parse_exception) | The exception that is thrown when a JSON message cannot be parsed.
+`class `[`LightJson::Serialization::JsonReader`](#class_light_json_1_1_serialization_1_1_json_reader) | Represents a reader that can read JsonValues.
+`class `[`LightJson::Serialization::JsonSerializationException`](#class_light_json_1_1_serialization_1_1_json_serialization_exception) | The exception that is thrown when a JSON value cannot be serialized.
+`class `[`LightJson::Serialization::JsonWriter`](#class_light_json_1_1_serialization_1_1_json_writer) | Represents a writer that can write string representations of JsonValues.
+`class `[`LightJson::Serialization::TextScanner`](#class_light_json_1_1_serialization_1_1_text_scanner) | Represents a text scanner that reads one character at a time.
+`struct `[`LightJson::Serialization::TextPosition`](#struct_light_json_1_1_serialization_1_1_text_position) | Represents a position within a plain text resource.
+
+# class `LightJson::Serialization::JsonParseException` 
+
+```
+class LightJson::Serialization::JsonParseException
+  : public Exception
+```  
+
+The exception that is thrown when a JSON message cannot be parsed.
+
+This exception is only intended to be thrown by [LightJson](#namespace_light_json).
+
+## Summary
+
+ Members                        | Descriptions                                
+--------------------------------|---------------------------------------------
+`public inline  `[`JsonParseException`](#class_light_json_1_1_serialization_1_1_json_parse_exception_1acb5df85d11392122cfb6992b22bb2b21)`()` | Initializes a new instance of [JsonParseException](#class_light_json_1_1_serialization_1_1_json_parse_exception).
+`public inline  `[`JsonParseException`](#class_light_json_1_1_serialization_1_1_json_parse_exception_1a5fa3df142295ebde043b2566f6093a3d)`(`[`ErrorType`](#class_light_json_1_1_serialization_1_1_json_parse_exception_1a9157596805755c8307bfbd1b3e937684)` type,`[`TextPosition`](#struct_light_json_1_1_serialization_1_1_text_position)` position)` | Initializes a new instance of [JsonParseException](#class_light_json_1_1_serialization_1_1_json_parse_exception) with the given error type and position.
+`public inline  `[`JsonParseException`](#class_light_json_1_1_serialization_1_1_json_parse_exception_1a7ebac47381d0a5fe717e28010c3a0875)`(string message,`[`ErrorType`](#class_light_json_1_1_serialization_1_1_json_parse_exception_1a9157596805755c8307bfbd1b3e937684)` type,`[`TextPosition`](#struct_light_json_1_1_serialization_1_1_text_position)` position)` | Initializes a new instance of [JsonParseException](#class_light_json_1_1_serialization_1_1_json_parse_exception) with the given message, error type, and position.
+
+## Members
+
+#### `public inline  `[`JsonParseException`](#class_light_json_1_1_serialization_1_1_json_parse_exception_1acb5df85d11392122cfb6992b22bb2b21)`()` 
+
+Initializes a new instance of [JsonParseException](#class_light_json_1_1_serialization_1_1_json_parse_exception).
+
+#### `public inline  `[`JsonParseException`](#class_light_json_1_1_serialization_1_1_json_parse_exception_1a5fa3df142295ebde043b2566f6093a3d)`(`[`ErrorType`](#class_light_json_1_1_serialization_1_1_json_parse_exception_1a9157596805755c8307bfbd1b3e937684)` type,`[`TextPosition`](#struct_light_json_1_1_serialization_1_1_text_position)` position)` 
+
+Initializes a new instance of [JsonParseException](#class_light_json_1_1_serialization_1_1_json_parse_exception) with the given error type and position.
+
+#### Parameters
+* `type` The error type that describes the cause of the error.
+
+* `position` The position in the text where the error occurred.
+
+#### `public inline  `[`JsonParseException`](#class_light_json_1_1_serialization_1_1_json_parse_exception_1a7ebac47381d0a5fe717e28010c3a0875)`(string message,`[`ErrorType`](#class_light_json_1_1_serialization_1_1_json_parse_exception_1a9157596805755c8307bfbd1b3e937684)` type,`[`TextPosition`](#struct_light_json_1_1_serialization_1_1_text_position)` position)` 
+
+Initializes a new instance of [JsonParseException](#class_light_json_1_1_serialization_1_1_json_parse_exception) with the given message, error type, and position.
+
+#### Parameters
+* `message` The message that describes the error.
+
+* `type` The error type that describes the cause of the error.
+
+* `position` The position in the text where the error occurred.
+
+# class `LightJson::Serialization::JsonReader` 
+
+Represents a reader that can read JsonValues.
+
+## Summary
+
+ Members                        | Descriptions                                
+--------------------------------|---------------------------------------------
+
+## Members
+
+# class `LightJson::Serialization::JsonSerializationException` 
+
+```
+class LightJson::Serialization::JsonSerializationException
+  : public Exception
+```  
+
+The exception that is thrown when a JSON value cannot be serialized.
+
+This exception is only intended to be thrown by [LightJson](#namespace_light_json).
+
+## Summary
+
+ Members                        | Descriptions                                
+--------------------------------|---------------------------------------------
+`public inline  `[`JsonSerializationException`](#class_light_json_1_1_serialization_1_1_json_serialization_exception_1a1246095f09c9e2a13fe5f9900bb0b8e4)`()` | Initializes a new instance of [JsonSerializationException](#class_light_json_1_1_serialization_1_1_json_serialization_exception).
+`public inline  `[`JsonSerializationException`](#class_light_json_1_1_serialization_1_1_json_serialization_exception_1a4fba8349d350728ae1417e05edf6704b)`(`[`ErrorType`](#class_light_json_1_1_serialization_1_1_json_serialization_exception_1a5f46993afb6bbbb9f3a3d8981281af20)` type)` | Initializes a new instance of [JsonSerializationException](#class_light_json_1_1_serialization_1_1_json_serialization_exception) with the given error type.
+`public inline  `[`JsonSerializationException`](#class_light_json_1_1_serialization_1_1_json_serialization_exception_1af97ceaee9d7193df2a70b0ac5db33e63)`(string message,`[`ErrorType`](#class_light_json_1_1_serialization_1_1_json_serialization_exception_1a5f46993afb6bbbb9f3a3d8981281af20)` type)` | Initializes a new instance of [JsonSerializationException](#class_light_json_1_1_serialization_1_1_json_serialization_exception) with the given message and error type.
+
+## Members
+
+#### `public inline  `[`JsonSerializationException`](#class_light_json_1_1_serialization_1_1_json_serialization_exception_1a1246095f09c9e2a13fe5f9900bb0b8e4)`()` 
+
+Initializes a new instance of [JsonSerializationException](#class_light_json_1_1_serialization_1_1_json_serialization_exception).
+
+#### `public inline  `[`JsonSerializationException`](#class_light_json_1_1_serialization_1_1_json_serialization_exception_1a4fba8349d350728ae1417e05edf6704b)`(`[`ErrorType`](#class_light_json_1_1_serialization_1_1_json_serialization_exception_1a5f46993afb6bbbb9f3a3d8981281af20)` type)` 
+
+Initializes a new instance of [JsonSerializationException](#class_light_json_1_1_serialization_1_1_json_serialization_exception) with the given error type.
+
+#### Parameters
+* `type` The error type that describes the cause of the error.
+
+#### `public inline  `[`JsonSerializationException`](#class_light_json_1_1_serialization_1_1_json_serialization_exception_1af97ceaee9d7193df2a70b0ac5db33e63)`(string message,`[`ErrorType`](#class_light_json_1_1_serialization_1_1_json_serialization_exception_1a5f46993afb6bbbb9f3a3d8981281af20)` type)` 
+
+Initializes a new instance of [JsonSerializationException](#class_light_json_1_1_serialization_1_1_json_serialization_exception) with the given message and error type.
+
+#### Parameters
+* `message` The message that describes the error.
+
+* `type` The error type that describes the cause of the error.
+
+# class `LightJson::Serialization::JsonWriter` 
+
+```
+class LightJson::Serialization::JsonWriter
+  : public IDisposable
+```  
+
+Represents a writer that can write string representations of JsonValues.
+
+## Summary
+
+ Members                        | Descriptions                                
+--------------------------------|---------------------------------------------
+`public inline  `[`JsonWriter`](#class_light_json_1_1_serialization_1_1_json_writer_1a941ea8e7c31ff7da8808746f81d7aff0)`()` | Initializes a new instance of [JsonWriter](#class_light_json_1_1_serialization_1_1_json_writer).
+`public inline  `[`JsonWriter`](#class_light_json_1_1_serialization_1_1_json_writer_1a4a6b01db0ae19bfab52a15fff0bd1970)`(bool pretty)` | Initializes a new instance of [JsonWriter](#class_light_json_1_1_serialization_1_1_json_writer).
+`public inline string `[`Serialize`](#class_light_json_1_1_serialization_1_1_json_writer_1a3d80710745c91fdbe678f976cdc908c6)`(`[`JsonValue`](#struct_light_json_1_1_json_value)` jsonValue)` | Returns a string representation of the given [JsonValue](#struct_light_json_1_1_json_value).
+`public inline void `[`Dispose`](#class_light_json_1_1_serialization_1_1_json_writer_1a1f69da8e4e0ef5831444d96a9f72f844)`()` | Releases all the resources used by this object.
+
+## Members
+
+#### `public inline  `[`JsonWriter`](#class_light_json_1_1_serialization_1_1_json_writer_1a941ea8e7c31ff7da8808746f81d7aff0)`()` 
+
+Initializes a new instance of [JsonWriter](#class_light_json_1_1_serialization_1_1_json_writer).
+
+#### `public inline  `[`JsonWriter`](#class_light_json_1_1_serialization_1_1_json_writer_1a4a6b01db0ae19bfab52a15fff0bd1970)`(bool pretty)` 
+
+Initializes a new instance of [JsonWriter](#class_light_json_1_1_serialization_1_1_json_writer).
+
+#### Parameters
+* `pretty` A value indicating whether the output of the writer should be human-readable.
+
+#### `public inline string `[`Serialize`](#class_light_json_1_1_serialization_1_1_json_writer_1a3d80710745c91fdbe678f976cdc908c6)`(`[`JsonValue`](#struct_light_json_1_1_json_value)` jsonValue)` 
+
+Returns a string representation of the given [JsonValue](#struct_light_json_1_1_json_value).
+
+#### Parameters
+* `jsonValue` The [JsonValue](#struct_light_json_1_1_json_value) to serialize.
+
+#### `public inline void `[`Dispose`](#class_light_json_1_1_serialization_1_1_json_writer_1a1f69da8e4e0ef5831444d96a9f72f844)`()` 
+
+Releases all the resources used by this object.
+
+# class `LightJson::Serialization::TextScanner` 
+
+Represents a text scanner that reads one character at a time.
+
+## Summary
+
+ Members                        | Descriptions                                
+--------------------------------|---------------------------------------------
+`public inline  `[`TextScanner`](#class_light_json_1_1_serialization_1_1_text_scanner_1a9799580b075706faec14cb502755660c)`(TextReader reader)` | Initializes a new instance of [TextScanner](#class_light_json_1_1_serialization_1_1_text_scanner).
+`public inline char `[`Peek`](#class_light_json_1_1_serialization_1_1_text_scanner_1ae3dcba6bac7152398498a57be9f327f9)`()` | Reads the next character in the stream without changing the current position.
+`public inline char `[`Read`](#class_light_json_1_1_serialization_1_1_text_scanner_1af240c088f37c2b70d9f898964e4e155f)`()` | Reads the next character in the stream, advancing the text position.
+`public inline void `[`SkipWhitespace`](#class_light_json_1_1_serialization_1_1_text_scanner_1a5cb96d47ba47baf23c2202e0eb5db4b3)`()` | Advances the scanner to next non-whitespace character.
+`public inline void `[`Assert`](#class_light_json_1_1_serialization_1_1_text_scanner_1a188dbfe6bf38640fe99cf63c70d57bbb)`(char next)` | Verifies that the given character matches the next character in the stream. If the characters do not match, an exception will be thrown.
+`public inline void `[`Assert`](#class_light_json_1_1_serialization_1_1_text_scanner_1a420bd647b3b845546a239af0707069a8)`(string next)` | Verifies that the given string matches the next characters in the stream. If the strings do not match, an exception will be thrown.
+
+## Members
+
+#### `public inline  `[`TextScanner`](#class_light_json_1_1_serialization_1_1_text_scanner_1a9799580b075706faec14cb502755660c)`(TextReader reader)` 
+
+Initializes a new instance of [TextScanner](#class_light_json_1_1_serialization_1_1_text_scanner).
+
+#### Parameters
+* `reader` The TextReader to read the text.
+
+#### `public inline char `[`Peek`](#class_light_json_1_1_serialization_1_1_text_scanner_1ae3dcba6bac7152398498a57be9f327f9)`()` 
+
+Reads the next character in the stream without changing the current position.
+
+#### `public inline char `[`Read`](#class_light_json_1_1_serialization_1_1_text_scanner_1af240c088f37c2b70d9f898964e4e155f)`()` 
+
+Reads the next character in the stream, advancing the text position.
+
+#### `public inline void `[`SkipWhitespace`](#class_light_json_1_1_serialization_1_1_text_scanner_1a5cb96d47ba47baf23c2202e0eb5db4b3)`()` 
+
+Advances the scanner to next non-whitespace character.
+
+#### `public inline void `[`Assert`](#class_light_json_1_1_serialization_1_1_text_scanner_1a188dbfe6bf38640fe99cf63c70d57bbb)`(char next)` 
+
+Verifies that the given character matches the next character in the stream. If the characters do not match, an exception will be thrown.
+
+#### Parameters
+* `next` The expected character.
+
+#### `public inline void `[`Assert`](#class_light_json_1_1_serialization_1_1_text_scanner_1a420bd647b3b845546a239af0707069a8)`(string next)` 
+
+Verifies that the given string matches the next characters in the stream. If the strings do not match, an exception will be thrown.
+
+#### Parameters
+* `next` The expected string.
+
+# struct `LightJson::Serialization::TextPosition` 
+
+Represents a position within a plain text resource.
+
+## Summary
+
+ Members                        | Descriptions                                
+--------------------------------|---------------------------------------------
+`public long `[`column`](#struct_light_json_1_1_serialization_1_1_text_position_1aac03bf3e1eaa383b32bfaa75622eb2f6) | The column position, 0-based.
+`public long `[`line`](#struct_light_json_1_1_serialization_1_1_text_position_1a216a047b931194544c19b8ba57c81066) | The line position, 0-based.
+
+## Members
+
+#### `public long `[`column`](#struct_light_json_1_1_serialization_1_1_text_position_1aac03bf3e1eaa383b32bfaa75622eb2f6) 
+
+The column position, 0-based.
+
+#### `public long `[`line`](#struct_light_json_1_1_serialization_1_1_text_position_1a216a047b931194544c19b8ba57c81066) 
+
+The line position, 0-based.
+
+# class `Conversion` 
+
+## Summary
+
+ Members                        | Descriptions                                
+--------------------------------|---------------------------------------------
+
+## Members
+
+# class `Exception` 
+
+## Summary
+
+ Members                        | Descriptions                                
+--------------------------------|---------------------------------------------
+
+## Members
+
 # class `ICollection` 
+
+## Summary
+
+ Members                        | Descriptions                                
+--------------------------------|---------------------------------------------
+
+## Members
+
+# class `IDisposable` 
+
+## Summary
+
+ Members                        | Descriptions                                
+--------------------------------|---------------------------------------------
+
+## Members
+
+# class `IEnumerable` 
+
+## Summary
+
+ Members                        | Descriptions                                
+--------------------------------|---------------------------------------------
+
+## Members
+
+# class `IEnumerable< KeyValuePair< string, JsonValue >>` 
 
 ## Summary
 
@@ -557,7 +1262,64 @@ class BGC::Utility::EmptyMonobehaviour
 
 ## Members
 
+# class `LightJson::JsonArray::JsonArrayDebugView` 
+
+## Summary
+
+ Members                        | Descriptions                                
+--------------------------------|---------------------------------------------
+`public inline  `[`JsonArrayDebugView`](#class_light_json_1_1_json_array_1_1_json_array_debug_view_1ad890eb6fa60f116b0fdac7bf6a194422)`(`[`JsonArray`](#class_light_json_1_1_json_array)` jsonArray)` | 
+
+## Members
+
+#### `public inline  `[`JsonArrayDebugView`](#class_light_json_1_1_json_array_1_1_json_array_debug_view_1ad890eb6fa60f116b0fdac7bf6a194422)`(`[`JsonArray`](#class_light_json_1_1_json_array)` jsonArray)` 
+
+# class `LightJson::JsonObject::JsonObjectDebugView` 
+
+## Summary
+
+ Members                        | Descriptions                                
+--------------------------------|---------------------------------------------
+`public inline  `[`JsonObjectDebugView`](#class_light_json_1_1_json_object_1_1_json_object_debug_view_1abc8f2f1fa0008d8dc295f5f9d26d0ab5)`(`[`JsonObject`](#class_light_json_1_1_json_object)` jsonObject)` | 
+
+## Members
+
+#### `public inline  `[`JsonObjectDebugView`](#class_light_json_1_1_json_object_1_1_json_object_debug_view_1abc8f2f1fa0008d8dc295f5f9d26d0ab5)`(`[`JsonObject`](#class_light_json_1_1_json_object)` jsonObject)` 
+
+# class `LightJson::JsonValue::JsonValueDebugView` 
+
+## Summary
+
+ Members                        | Descriptions                                
+--------------------------------|---------------------------------------------
+`public inline  `[`JsonValueDebugView`](#class_light_json_1_1_json_value_1_1_json_value_debug_view_1ab3ec2331cfbd4ecd74f7fe40cd4e8611)`(`[`JsonValue`](#struct_light_json_1_1_json_value)` jsonValue)` | 
+
+## Members
+
+#### `public inline  `[`JsonValueDebugView`](#class_light_json_1_1_json_value_1_1_json_value_debug_view_1ab3ec2331cfbd4ecd74f7fe40cd4e8611)`(`[`JsonValue`](#struct_light_json_1_1_json_value)` jsonValue)` 
+
+# class `LightJson::JsonObject::JsonObjectDebugView::KeyValuePair` 
+
+## Summary
+
+ Members                        | Descriptions                                
+--------------------------------|---------------------------------------------
+`public inline  `[`KeyValuePair`](#class_light_json_1_1_json_object_1_1_json_object_debug_view_1_1_key_value_pair_1a95ae927fe46e059f4a183f5d5b28669e)`(string key,`[`JsonValue`](#struct_light_json_1_1_json_value)` value)` | 
+
+## Members
+
+#### `public inline  `[`KeyValuePair`](#class_light_json_1_1_json_object_1_1_json_object_debug_view_1_1_key_value_pair_1a95ae927fe46e059f4a183f5d5b28669e)`(string key,`[`JsonValue`](#struct_light_json_1_1_json_value)` value)` 
+
 # class `MonoBehaviour` 
+
+## Summary
+
+ Members                        | Descriptions                                
+--------------------------------|---------------------------------------------
+
+## Members
+
+# class `PropertyAttribute` 
 
 ## Summary
 
