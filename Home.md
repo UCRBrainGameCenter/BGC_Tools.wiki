@@ -32,6 +32,7 @@
 `namespace `[`BGC::DataStructures::Generic`](#namespace_b_g_c_1_1_data_structures_1_1_generic) | 
 `namespace `[`BGC::Extensions`](#namespace_b_g_c_1_1_extensions) | 
 `namespace `[`BGC::IO`](#namespace_b_g_c_1_1_i_o) | 
+`namespace `[`BGC::UI`](#namespace_b_g_c_1_1_u_i) | 
 `namespace `[`BGC::Utility`](#namespace_b_g_c_1_1_utility) | 
 `namespace `[`BGC::Utility::Inspector`](#namespace_b_g_c_1_1_utility_1_1_inspector) | 
 `namespace `[`BGC::Utility::Math`](#namespace_b_g_c_1_1_utility_1_1_math) | 
@@ -434,23 +435,11 @@ Construct a node with an array of children
  Members                        | Descriptions                                
 --------------------------------|---------------------------------------------
 `class `[`BGC::Extensions::ArrayExtensions`](#class_b_g_c_1_1_extensions_1_1_array_extensions) | 
-`class `[`BGC::Extensions::GraphicExtensions`](#class_b_g_c_1_1_extensions_1_1_graphic_extensions) | Set of extensions to image that allow for easy modification of the image's color.
 `class `[`BGC::Extensions::JsonExtensions`](#class_b_g_c_1_1_extensions_1_1_json_extensions) | 
 `class `[`BGC::Extensions::ListExtension`](#class_b_g_c_1_1_extensions_1_1_list_extension) | Set of extensions for a list for easier use of ILists
 `class `[`BGC::Extensions::Vector2Extension`](#class_b_g_c_1_1_extensions_1_1_vector2_extension) | Set of extensions for unity data structure Vector2
 
 # class `BGC::Extensions::ArrayExtensions` 
-
-## Summary
-
- Members                        | Descriptions                                
---------------------------------|---------------------------------------------
-
-## Members
-
-# class `BGC::Extensions::GraphicExtensions` 
-
-Set of extensions to image that allow for easy modification of the image's color.
 
 ## Summary
 
@@ -498,6 +487,10 @@ Set of extensions for unity data structure Vector2
 --------------------------------|---------------------------------------------
 `class `[`BGC::IO::DataManagement`](#class_b_g_c_1_1_i_o_1_1_data_management) | 
 `class `[`BGC::IO::FileExtensions`](#class_b_g_c_1_1_i_o_1_1_file_extensions) | 
+`class `[`BGC::IO::FilePath`](#class_b_g_c_1_1_i_o_1_1_file_path) | 
+`class `[`BGC::IO::FileReader`](#class_b_g_c_1_1_i_o_1_1_file_reader) | 
+`class `[`BGC::IO::FileWriter`](#class_b_g_c_1_1_i_o_1_1_file_writer) | 
+`class `[`BGC::IO::ParsingException`](#class_b_g_c_1_1_i_o_1_1_parsing_exception) | 
 
 # class `BGC::IO::DataManagement` 
 
@@ -528,6 +521,97 @@ Set of extensions for unity data structure Vector2
 #### `public const string `[`XML`](#class_b_g_c_1_1_i_o_1_1_file_extensions_1a4297a3c71675197f30f54e432175dabb) 
 
 #### `public const string `[`BGC`](#class_b_g_c_1_1_i_o_1_1_file_extensions_1abec966fc1936e2ad22be61407425888c) 
+
+# class `BGC::IO::FilePath` 
+
+## Summary
+
+ Members                        | Descriptions                                
+--------------------------------|---------------------------------------------
+
+## Members
+
+# class `BGC::IO::FileReader` 
+
+## Summary
+
+ Members                        | Descriptions                                
+--------------------------------|---------------------------------------------
+`public const string `[`ErrorLogExtension`](#class_b_g_c_1_1_i_o_1_1_file_reader_1acf6959c58512b3c03cec039b5ccc1b40) | 
+
+## Members
+
+#### `public const string `[`ErrorLogExtension`](#class_b_g_c_1_1_i_o_1_1_file_reader_1acf6959c58512b3c03cec039b5ccc1b40) 
+
+# class `BGC::IO::FileWriter` 
+
+## Summary
+
+ Members                        | Descriptions                                
+--------------------------------|---------------------------------------------
+
+## Members
+
+# class `BGC::IO::ParsingException` 
+
+```
+class BGC::IO::ParsingException
+  : public Exception
+```  
+
+## Summary
+
+ Members                        | Descriptions                                
+--------------------------------|---------------------------------------------
+`public string `[`correctiveAction`](#class_b_g_c_1_1_i_o_1_1_parsing_exception_1aa93174bb22d95a6b5304dbaf3f9acbd3) | 
+`public inline  `[`ParsingException`](#class_b_g_c_1_1_i_o_1_1_parsing_exception_1a25e959a6826174ef343b110d84162836)`(string message,string correctiveAction)` | 
+
+## Members
+
+#### `public string `[`correctiveAction`](#class_b_g_c_1_1_i_o_1_1_parsing_exception_1aa93174bb22d95a6b5304dbaf3f9acbd3) 
+
+#### `public inline  `[`ParsingException`](#class_b_g_c_1_1_i_o_1_1_parsing_exception_1a25e959a6826174ef343b110d84162836)`(string message,string correctiveAction)` 
+
+# namespace `BGC::UI` 
+
+## Summary
+
+ Members                        | Descriptions                                
+--------------------------------|---------------------------------------------
+`class `[`BGC::UI::ColorExtensions`](#class_b_g_c_1_1_u_i_1_1_color_extensions) | 
+`class `[`BGC::UI::GraphicExtensions`](#class_b_g_c_1_1_u_i_1_1_graphic_extensions) | Set of extensions to image that allow for easy modification of the image's color.
+`class `[`BGC::UI::ImageExtensions`](#class_b_g_c_1_1_u_i_1_1_image_extensions) | Set of extensions to image that allow for easy modification of the image's color.
+
+# class `BGC::UI::ColorExtensions` 
+
+## Summary
+
+ Members                        | Descriptions                                
+--------------------------------|---------------------------------------------
+
+## Members
+
+# class `BGC::UI::GraphicExtensions` 
+
+Set of extensions to image that allow for easy modification of the image's color.
+
+## Summary
+
+ Members                        | Descriptions                                
+--------------------------------|---------------------------------------------
+
+## Members
+
+# class `BGC::UI::ImageExtensions` 
+
+Set of extensions to image that allow for easy modification of the image's color.
+
+## Summary
+
+ Members                        | Descriptions                                
+--------------------------------|---------------------------------------------
+
+## Members
 
 # namespace `BGC::Utility` 
 
