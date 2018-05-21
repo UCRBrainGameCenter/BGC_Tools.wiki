@@ -4,42 +4,22 @@
 --------------------------------|---------------------------------------------
 `public The MIT `[`License`](#_l_i_c_e_n_s_e_8txt_1a8df284531fa4e8c4832111d161b918e2)`(MIT)`            | 
 `public The MIT free of to any person obtaining a `[`copy`](#_l_i_c_e_n_s_e_8txt_1aff1d4c6b756ebf691fa44a0904f68658)` of this software and associated documentation `[`files`](#_l_i_c_e_n_s_e_8txt_1abdb4f4971cf029244bb81834ee9b393d)`(the"Software")`            | 
-`public function `[`toggleVisibility`](#dynsections_8js_1a1922c462474df7dfd18741c961d59a25)`(linkObj)`            | 
-`public function `[`updateStripes`](#dynsections_8js_1a8f7493ad859d4fbf2523917511ee7177)`()`            | 
-`public function `[`toggleLevel`](#dynsections_8js_1a19f577cc1ba571396a85bb1f48bf4df2)`(level)`            | 
-`public function `[`toggleFolder`](#dynsections_8js_1af244da4527af2d845dca04f5656376cd)`(id)`            | 
-`public function `[`toggleInherit`](#dynsections_8js_1ac057b640b17ff32af11ced151c9305b4)`(id)`            | 
-`public `[`b`](#jquery_8js_1a2fa551895933fae935a0a6b87282241d)` `[`extend`](#jquery_8js_1a5fb206c91c64d1be35fde236706eab86)`({cssHooks:{opacity:{get:function(bw, bv){`[`if](#svgpan_8js_1af5ea8bd8b0e968d48c903e56d0e3afd4)(bv){var e=[Z](#jquery_8js_1adc18d83abfd9f87d396e8fd6b6ac0fe1)(bw,"opacity","opacity");return e===""?"1":e}else{return bw.style.opacity}}}}, cssNumber:{fillOpacity:true, fontWeight:true, lineHeight:true, opacity:true, orphans:true, widows:true, zIndex:true, zoom:true}, cssProps:{"float":b.support.cssFloat?"cssFloat":"styleFloat"}, style:function(bx, bw, bD, by){[if](#svgpan_8js_1af5ea8bd8b0e968d48c903e56d0e3afd4)(!bx\|\|bx.nodeType===3\|\|bx.nodeType===8\|\|!bx.style){return}var bB, bC, bz=b.camelCase(bw), bv=bx.style, bE=b.cssHooks[bz];bw=b.cssProps[bz]\|\|bz;[if](#svgpan_8js_1af5ea8bd8b0e968d48c903e56d0e3afd4)(bD!==[L](#jquery_8js_1a38ee4c0b5f4fe2a18d0c783af540d253)){bC=typeof bD;[if](#svgpan_8js_1af5ea8bd8b0e968d48c903e56d0e3afd4)(bC==="string"&&(bB=I.exec(bD))){bD=(+(bB[1]+1)*+bB[2])+parseFloat([b.css](#jquery_8js_1a89ad527fcd82c01ebb587332f5b4fcd4)(bx, bw));bC="number"}if(bD==null\|\|bC==="number"&&isNaN(bD)){return}[if](#svgpan_8js_1af5ea8bd8b0e968d48c903e56d0e3afd4)(bC==="number"&&!b.cssNumber[bz]){bD+="px"}if(!bE\|\|!("set"in bE)\|\|(bD=bE.set(bx, bD))!==[L](#jquery_8js_1a38ee4c0b5f4fe2a18d0c783af540d253)){try{bv[bw]=bD}catch(bA){}}}else{[if](#svgpan_8js_1af5ea8bd8b0e968d48c903e56d0e3afd4)(bE &&"get"in bE &&(bB=bE.get(bx, false, by))!==[L](#jquery_8js_1a38ee4c0b5f4fe2a18d0c783af540d253)){return bB}return bv[bw]}}, css:function(by, bx, bv){var bw, e;bx=b.camelCase(bx);e=b.cssHooks[bx];bx=b.cssProps[bx]\|\|bx;[if](#svgpan_8js_1af5ea8bd8b0e968d48c903e56d0e3afd4)(bx==="cssFloat"){bx="float"}if(e &&"get"in e &&(bw=e.get(by, true, bv))!==[L](#jquery_8js_1a38ee4c0b5f4fe2a18d0c783af540d253)){return bw}else{[if](#svgpan_8js_1af5ea8bd8b0e968d48c903e56d0e3afd4)([Z](#jquery_8js_1adc18d83abfd9f87d396e8fd6b6ac0fe1)){return [Z`](#jquery_8js_1adc18d83abfd9f87d396e8fd6b6ac0fe1)(by, bx)}}}, swap:function(bx, bw, by){var e={};for(var bv in bw){e[bv]=bx.style[bv];bx.style[bv]=bw[bv]}by.call(bx);for(bv in bw)`{bx.style[bv]=e[bv]}}})`            | 
-`public `[`b`](#jquery_8js_1a2fa551895933fae935a0a6b87282241d)` `[`each`](#jquery_8js_1a871ff39db627c54c710a3e9909b8234c)`(function(bv, e){b.cssHooks`[`e]={get:function(by, bx, bw){var bz;[if](#svgpan_8js_1af5ea8bd8b0e968d48c903e56d0e3afd4)(bx){[if](#svgpan_8js_1af5ea8bd8b0e968d48c903e56d0e3afd4)(by.offsetWidth!==0){return [p](#jquery_8js_1a2335e57f79b6acfb6de59c235dc8a83e)(by, e, bw)}else{b.swap(by, a7, function(){bz=[p](#jquery_8js_1a2335e57f79b6acfb6de59c235dc8a83e)(by, e, bw)})}return bz}}, set:function(bw, bx){[if](#svgpan_8js_1af5ea8bd8b0e968d48c903e56d0e3afd4)(bc.test(bx)){bx=parseFloat(bx);[if`](#svgpan_8js_1af5ea8bd8b0e968d48c903e56d0e3afd4)(bx >=0)`{return bx+"px"}}else{return bx}}}})`            | 
-`public  `[`if`](#jquery_8js_1a9db6d45a025ad692282fe23e69eeba43)`(!b.support. opacity)`            | 
-`public  `[`b`](#jquery_8js_1a2fa551895933fae935a0a6b87282241d)`(function(){`[`if](#svgpan_8js_1af5ea8bd8b0e968d48c903e56d0e3afd4)(!b.support.reliableMarginRight){b.cssHooks.marginRight={get:function(bw, bv){var e;b.swap(bw,{display:"inline-block"}, function(){[if](#svgpan_8js_1af5ea8bd8b0e968d48c903e56d0e3afd4)(bv){e=[Z`](#jquery_8js_1adc18d83abfd9f87d396e8fd6b6ac0fe1)(bw,"margin-right","marginRight")}else{e=bw.style.marginRight}})`;return e}}}})`            | 
-`public  `[`if`](#jquery_8js_1a30d3d2cd5b567c9f31b2aa30b9cb3bb8)`(av.defaultView &&av.defaultView. getComputedStyle)`            | 
-`public  `[`if`](#jquery_8js_1a2c54bd8ed7482e89d19331ba61fe221c)`(av.documentElement. currentStyle)`            | 
-`public function `[`p`](#jquery_8js_1a2335e57f79b6acfb6de59c235dc8a83e)`(by,bw,bv)`            | 
-`public  `[`if`](#jquery_8js_1a42cbfadee2b4749e8f699ea8d745a0e4)`(b.expr &&b.expr. filters)`            | 
-`public function `[`convertToId`](#search_8js_1a196a29bd5a5ee7cd5b485e0753a49e57)`(search)`            | 
-`public function `[`getXPos`](#search_8js_1a76d24aea0009f892f8ccc31d941c0a2b)`(item)`            | 
-`public function `[`getYPos`](#search_8js_1a8d7b405228661d7b6216b6925d2b8a69)`(item)`            | 
-`public function `[`SearchBox`](#search_8js_1a52066106482f8136aa9e0ec859e8188f)`(name,resultsPath,inFrame,label)`            | 
-`public function `[`SearchResults`](#search_8js_1a9189b9f7a32b6bc78240f40348f7fe03)`(name)`            | 
-`public function `[`setKeyActions`](#search_8js_1a98192fa2929bb8e4b0a890a4909ab9b2)`(elem,action)`            | 
-`public function `[`setClassAttr`](#search_8js_1a499422fc054a5278ae32801ec0082c56)`(elem,attr)`            | 
-`public function `[`createResults`](#search_8js_1a6b2c651120de3ed1dcf0d85341d51895)`()`            | 
-`public function `[`init_search`](#search_8js_1ae95ec7d5d450d0a8d6928a594798aaf4)`()`            | 
-`public  `[`if`](#svgpan_8js_1af5ea8bd8b0e968d48c903e56d0e3afd4)`(! window)`            | 
-`public function `[`show`](#svgpan_8js_1aa8d9f2083cafa2af98efafed94901079)`()`            | Show the graph in the middle of the view, scaled to fit
-`public function `[`init`](#svgpan_8js_1a898016c74bec720a57cce798a2ed4ee2)`(evt)`            | Register handlers
 `namespace `[`BGC::DataStructures::Generic`](#namespace_b_g_c_1_1_data_structures_1_1_generic) | 
 `namespace `[`BGC::Extensions`](#namespace_b_g_c_1_1_extensions) | 
 `namespace `[`BGC::IO`](#namespace_b_g_c_1_1_i_o) | 
+`namespace `[`BGC::IO::Logging`](#namespace_b_g_c_1_1_i_o_1_1_logging) | 
+`namespace `[`BGC::MonoUtility`](#namespace_b_g_c_1_1_mono_utility) | 
 `namespace `[`BGC::UI`](#namespace_b_g_c_1_1_u_i) | 
 `namespace `[`BGC::Utility`](#namespace_b_g_c_1_1_utility) | 
 `namespace `[`BGC::Utility::Inspector`](#namespace_b_g_c_1_1_utility_1_1_inspector) | 
 `namespace `[`BGC::Utility::Math`](#namespace_b_g_c_1_1_utility_1_1_math) | 
+`namespace `[`BGC::Web`](#namespace_b_g_c_1_1_web) | 
+`namespace `[`BGC::Web::Utility`](#namespace_b_g_c_1_1_web_1_1_utility) | 
 `namespace `[`LightJson`](#namespace_light_json) | 
 `namespace `[`LightJson::Serialization`](#namespace_light_json_1_1_serialization) | 
-`class `[`Conversion`](#class_conversion) | 
+`class `[`BGC::Web::AWSServer::BodyKeys`](#class_b_g_c_1_1_web_1_1_a_w_s_server_1_1_body_keys) | 
 `class `[`Exception`](#class_exception) | 
+`class `[`BGC::Web::AWSServer::HeaderKeys`](#class_b_g_c_1_1_web_1_1_a_w_s_server_1_1_header_keys) | 
 `class `[`ICollection`](#class_i_collection) | 
 `class `[`IDisposable`](#class_i_disposable) | 
 `class `[`IEnumerable`](#class_i_enumerable) | 
@@ -58,145 +38,192 @@
 
 #### `public The MIT free of to any person obtaining a `[`copy`](#_l_i_c_e_n_s_e_8txt_1aff1d4c6b756ebf691fa44a0904f68658)` of this software and associated documentation `[`files`](#_l_i_c_e_n_s_e_8txt_1abdb4f4971cf029244bb81834ee9b393d)`(the"Software")` 
 
-#### `public function `[`toggleVisibility`](#dynsections_8js_1a1922c462474df7dfd18741c961d59a25)`(linkObj)` 
-
-#### `public function `[`updateStripes`](#dynsections_8js_1a8f7493ad859d4fbf2523917511ee7177)`()` 
-
-#### `public function `[`toggleLevel`](#dynsections_8js_1a19f577cc1ba571396a85bb1f48bf4df2)`(level)` 
-
-#### `public function `[`toggleFolder`](#dynsections_8js_1af244da4527af2d845dca04f5656376cd)`(id)` 
-
-#### `public function `[`toggleInherit`](#dynsections_8js_1ac057b640b17ff32af11ced151c9305b4)`(id)` 
-
-#### `public `[`b`](#jquery_8js_1a2fa551895933fae935a0a6b87282241d)` `[`extend`](#jquery_8js_1a5fb206c91c64d1be35fde236706eab86)`({cssHooks:{opacity:{get:function(bw, bv){`[`if](#svgpan_8js_1af5ea8bd8b0e968d48c903e56d0e3afd4)(bv){var e=[Z](#jquery_8js_1adc18d83abfd9f87d396e8fd6b6ac0fe1)(bw,"opacity","opacity");return e===""?"1":e}else{return bw.style.opacity}}}}, cssNumber:{fillOpacity:true, fontWeight:true, lineHeight:true, opacity:true, orphans:true, widows:true, zIndex:true, zoom:true}, cssProps:{"float":b.support.cssFloat?"cssFloat":"styleFloat"}, style:function(bx, bw, bD, by){[if](#svgpan_8js_1af5ea8bd8b0e968d48c903e56d0e3afd4)(!bx||bx.nodeType===3||bx.nodeType===8||!bx.style){return}var bB, bC, bz=b.camelCase(bw), bv=bx.style, bE=b.cssHooks[bz];bw=b.cssProps[bz]||bz;[if](#svgpan_8js_1af5ea8bd8b0e968d48c903e56d0e3afd4)(bD!==[L](#jquery_8js_1a38ee4c0b5f4fe2a18d0c783af540d253)){bC=typeof bD;[if](#svgpan_8js_1af5ea8bd8b0e968d48c903e56d0e3afd4)(bC==="string"&&(bB=I.exec(bD))){bD=(+(bB[1]+1)*+bB[2])+parseFloat([b.css](#jquery_8js_1a89ad527fcd82c01ebb587332f5b4fcd4)(bx, bw));bC="number"}if(bD==null||bC==="number"&&isNaN(bD)){return}[if](#svgpan_8js_1af5ea8bd8b0e968d48c903e56d0e3afd4)(bC==="number"&&!b.cssNumber[bz]){bD+="px"}if(!bE||!("set"in bE)||(bD=bE.set(bx, bD))!==[L](#jquery_8js_1a38ee4c0b5f4fe2a18d0c783af540d253)){try{bv[bw]=bD}catch(bA){}}}else{[if](#svgpan_8js_1af5ea8bd8b0e968d48c903e56d0e3afd4)(bE &&"get"in bE &&(bB=bE.get(bx, false, by))!==[L](#jquery_8js_1a38ee4c0b5f4fe2a18d0c783af540d253)){return bB}return bv[bw]}}, css:function(by, bx, bv){var bw, e;bx=b.camelCase(bx);e=b.cssHooks[bx];bx=b.cssProps[bx]||bx;[if](#svgpan_8js_1af5ea8bd8b0e968d48c903e56d0e3afd4)(bx==="cssFloat"){bx="float"}if(e &&"get"in e &&(bw=e.get(by, true, bv))!==[L](#jquery_8js_1a38ee4c0b5f4fe2a18d0c783af540d253)){return bw}else{[if](#svgpan_8js_1af5ea8bd8b0e968d48c903e56d0e3afd4)([Z](#jquery_8js_1adc18d83abfd9f87d396e8fd6b6ac0fe1)){return [Z`](#jquery_8js_1adc18d83abfd9f87d396e8fd6b6ac0fe1)(by, bx)}}}, swap:function(bx, bw, by){var e={};for(var bv in bw){e[bv]=bx.style[bv];bx.style[bv]=bw[bv]}by.call(bx);for(bv in bw)`{bx.style[bv]=e[bv]}}})` 
-
-#### `public `[`b`](#jquery_8js_1a2fa551895933fae935a0a6b87282241d)` `[`each`](#jquery_8js_1a871ff39db627c54c710a3e9909b8234c)`(function(bv, e){b.cssHooks`[`e]={get:function(by, bx, bw){var bz;[if](#svgpan_8js_1af5ea8bd8b0e968d48c903e56d0e3afd4)(bx){[if](#svgpan_8js_1af5ea8bd8b0e968d48c903e56d0e3afd4)(by.offsetWidth!==0){return [p](#jquery_8js_1a2335e57f79b6acfb6de59c235dc8a83e)(by, e, bw)}else{b.swap(by, a7, function(){bz=[p](#jquery_8js_1a2335e57f79b6acfb6de59c235dc8a83e)(by, e, bw)})}return bz}}, set:function(bw, bx){[if](#svgpan_8js_1af5ea8bd8b0e968d48c903e56d0e3afd4)(bc.test(bx)){bx=parseFloat(bx);[if`](#svgpan_8js_1af5ea8bd8b0e968d48c903e56d0e3afd4)(bx >=0)`{return bx+"px"}}else{return bx}}}})` 
-
-#### `public  `[`if`](#jquery_8js_1a9db6d45a025ad692282fe23e69eeba43)`(!b.support. opacity)` 
-
-#### `public  `[`b`](#jquery_8js_1a2fa551895933fae935a0a6b87282241d)`(function(){`[`if](#svgpan_8js_1af5ea8bd8b0e968d48c903e56d0e3afd4)(!b.support.reliableMarginRight){b.cssHooks.marginRight={get:function(bw, bv){var e;b.swap(bw,{display:"inline-block"}, function(){[if](#svgpan_8js_1af5ea8bd8b0e968d48c903e56d0e3afd4)(bv){e=[Z`](#jquery_8js_1adc18d83abfd9f87d396e8fd6b6ac0fe1)(bw,"margin-right","marginRight")}else{e=bw.style.marginRight}})`;return e}}}})` 
-
-#### `public  `[`if`](#jquery_8js_1a30d3d2cd5b567c9f31b2aa30b9cb3bb8)`(av.defaultView &&av.defaultView. getComputedStyle)` 
-
-#### `public  `[`if`](#jquery_8js_1a2c54bd8ed7482e89d19331ba61fe221c)`(av.documentElement. currentStyle)` 
-
-#### `public function `[`p`](#jquery_8js_1a2335e57f79b6acfb6de59c235dc8a83e)`(by,bw,bv)` 
-
-#### `public  `[`if`](#jquery_8js_1a42cbfadee2b4749e8f699ea8d745a0e4)`(b.expr &&b.expr. filters)` 
-
-#### `public function `[`convertToId`](#search_8js_1a196a29bd5a5ee7cd5b485e0753a49e57)`(search)` 
-
-#### `public function `[`getXPos`](#search_8js_1a76d24aea0009f892f8ccc31d941c0a2b)`(item)` 
-
-#### `public function `[`getYPos`](#search_8js_1a8d7b405228661d7b6216b6925d2b8a69)`(item)` 
-
-#### `public function `[`SearchBox`](#search_8js_1a52066106482f8136aa9e0ec859e8188f)`(name,resultsPath,inFrame,label)` 
-
-#### `public function `[`SearchResults`](#search_8js_1a9189b9f7a32b6bc78240f40348f7fe03)`(name)` 
-
-#### `public function `[`setKeyActions`](#search_8js_1a98192fa2929bb8e4b0a890a4909ab9b2)`(elem,action)` 
-
-#### `public function `[`setClassAttr`](#search_8js_1a499422fc054a5278ae32801ec0082c56)`(elem,attr)` 
-
-#### `public function `[`createResults`](#search_8js_1a6b2c651120de3ed1dcf0d85341d51895)`()` 
-
-#### `public function `[`init_search`](#search_8js_1ae95ec7d5d450d0a8d6928a594798aaf4)`()` 
-
-#### `public  `[`if`](#svgpan_8js_1af5ea8bd8b0e968d48c903e56d0e3afd4)`(! window)` 
-
-#### `public function `[`show`](#svgpan_8js_1aa8d9f2083cafa2af98efafed94901079)`()` 
-
-Show the graph in the middle of the view, scaled to fit
-
-#### `public function `[`init`](#svgpan_8js_1a898016c74bec720a57cce798a2ed4ee2)`(evt)` 
-
-Register handlers
-
 # namespace `BGC::DataStructures::Generic` 
 
 ## Summary
 
  Members                        | Descriptions                                
 --------------------------------|---------------------------------------------
-`class `[`BGC::DataStructures::Generic::Bag`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_bag) | Implementation of bag data structure. Refer to [https://algs4.cs.princeton.edu/13stacks/](https://algs4.cs.princeton.edu/13stacks/) for notes on how it suspposed to function and how this class can be improved
+`class `[`BGC::DataStructures::Generic::DepletableBag`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_depletable_bag) | An unstable-sort set structure that acts as a select-without-replace bag.
+`class `[`BGC::DataStructures::Generic::DepletableList`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_depletable_list) | A depletable/refillable set with an underlying list and defined order.
 `class `[`BGC::DataStructures::Generic::RingBuffer`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_ring_buffer) | Statically-sized ring buffer container.
 `class `[`BGC::DataStructures::Generic::RingBufferEnum`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_ring_buffer_enum) | [RingBuffer](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_ring_buffer) Enumerator class to enable proper list navigation.
 `struct `[`BGC::DataStructures::Generic::Node`](#struct_b_g_c_1_1_data_structures_1_1_generic_1_1_node) | [Generic](#namespace_b_g_c_1_1_data_structures_1_1_generic)[Node](#struct_b_g_c_1_1_data_structures_1_1_generic_1_1_node) for generating tree structure
 
-# class `BGC::DataStructures::Generic::Bag` 
+# class `BGC::DataStructures::Generic::DepletableBag` 
 
-Implementation of bag data structure. Refer to [https://algs4.cs.princeton.edu/13stacks/](https://algs4.cs.princeton.edu/13stacks/) for notes on how it suspposed to function and how this class can be improved
+```
+class BGC::DataStructures::Generic::DepletableBag
+  : public BGC::DataStructures::Generic::IDepletable< T >
+```  
 
-{This class is okay but not perfect. My particular issue with it is that I cannot clone the templates given. Cloning the templates would be ideal because we can keep the clean list safe from outside damage through modification. Inherently the code is less safe with this data structure if the programmer is not paying attention and making sure to program in cloning after a Pull and also not modifying the passed in list.} 
-
-#### Parameters
-* `T`
+An unstable-sort set structure that acts as a select-without-replace bag.
 
 ## Summary
 
  Members                        | Descriptions                                
 --------------------------------|---------------------------------------------
-`public inline  `[`Bag`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_bag_1a9f30d6800a20e470c9d5e91a85c85cfc)`(List< T > startingCleanList)` | Constructor method for bag with a list to build from
-`public inline  `[`Bag`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_bag_1a2acadd083b923e08d5bbabab66bd6492)`(T[] startingCleanList)` | Constructor method for a bag with an array to build from
-`public inline void `[`Add`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_bag_1af027787a3438a82559c9b230c8b3b4db)`(T element)` | Add element to the bag
-`public inline void `[`AddToBoth`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_bag_1a74fe9150b37d5280160ddb0b60e94394)`(T element)` | add element to clean list and current bag
-`public inline void `[`Reset`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_bag_1aaad99f592251ea3e692bc09a299bacda)`()` | Rese tbag to have entire clean list
-`public inline T `[`Pull`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_bag_1a973ad83603b8b21066784f14e3696c69)`(bool autoReset)` | Pull from the bag and reset if autoreset is set to true else receive default value.
-`public inline bool `[`IsEmpty`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_bag_1a4e9669d7074b3ae11330283c7feee630)`()` | Returns whether or not the bag is empty
-`public inline void `[`EmptyBag`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_bag_1aa13f3e9b86dd9d3f28ef31ae2eec406d)`()` | Empty the cleanlist so the bag will be empty.
+`public inline  `[`DepletableBag`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_depletable_bag_1a0fb80d2729ddd4ec7fe535a8cf936d93)`()` | 
+`public inline  `[`DepletableBag`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_depletable_bag_1aece2455c60dc6ed25f627a545814b8af)`(`[`IEnumerable`](#class_i_enumerable)`< T > values,bool autoRefill)` | 
+`public inline T `[`PopNext`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_depletable_bag_1a538c9ac61edb58a86a59a505b899d424)`()` | Removes and returns the next value in the [IDepletable](#interface_b_g_c_1_1_data_structures_1_1_generic_1_1_i_depletable)
+`public inline bool `[`TryPopNext`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_depletable_bag_1a266615a1ea0c824256b50d5a95fc275f)`(out T value)` | Removes the next value in the [IDepletable](#interface_b_g_c_1_1_data_structures_1_1_generic_1_1_i_depletable), if possible, and returns success
+`public inline void `[`Reset`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_depletable_bag_1a7a68ddb13f38ef242a3a25b33e89b7d5)`()` | Fills the bag back up.
+`public inline bool `[`DepleteValue`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_depletable_bag_1acf49fae3f246c9398538f121667ac8a6)`(T value)` | Mark the first instance of value as depleted
+`public inline bool `[`DepleteAllValue`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_depletable_bag_1afff7ddbfcc14bfdf70729f5e78cffc2c)`(T value)` | Mark all instances of value as depleted
+`public inline bool `[`ContainsAnywhere`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_depletable_bag_1ad8833537e13a667a064e05428b6193c1)`(T value)` | Seaches active and depeleted items for value
+`public inline IList< T > `[`GetAvailable`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_depletable_bag_1abc23d5cda5548142c9fd2f465c641f08)`()` | Returns a list of available items
+`public inline void `[`CopyAllTo`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_depletable_bag_1a8c18ae7f5067040c92ea4ba8dde35ff4)`(T[] array,int arrayIndex)` | Copies active and depleted values
+`public inline void `[`Add`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_depletable_bag_1a67de89d7f9e36103333ad06ccd5d9521)`(T value)` | 
+`public inline void `[`Clear`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_depletable_bag_1af49a6485db88601f00d4a9bbf983722c)`()` | 
+`public inline bool `[`Contains`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_depletable_bag_1aecb8256452754343679a716f14964f3d)`(T value)` | 
+`public inline void `[`CopyTo`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_depletable_bag_1a560a591b5563dc98eb09f819e5fc1bcc)`(T[] dest,int destIndex)` | 
+`public inline bool `[`Remove`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_depletable_bag_1aed0041ebeb097e0280b6c851d239979d)`(T item)` | 
+`public inline `[`IEnumerator`](#class_i_enumerator)`< T > `[`GetEnumerator`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_depletable_bag_1a21089391ec94779c0ae93ca36b1f4c59)`()` | 
+`protected List< T > `[`values`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_depletable_bag_1a0dbf26ad9db841cb8029feacf2112a8e) | 
+`protected int `[`availableCount`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_depletable_bag_1a40f8efa9d47a0b281f5df439f7d2c984) | 
 
 ## Members
 
-#### `public inline  `[`Bag`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_bag_1a9f30d6800a20e470c9d5e91a85c85cfc)`(List< T > startingCleanList)` 
+#### `public inline  `[`DepletableBag`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_depletable_bag_1a0fb80d2729ddd4ec7fe535a8cf936d93)`()` 
 
-Constructor method for bag with a list to build from
+#### `public inline  `[`DepletableBag`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_depletable_bag_1aece2455c60dc6ed25f627a545814b8af)`(`[`IEnumerable`](#class_i_enumerable)`< T > values,bool autoRefill)` 
 
-#### Parameters
-* `startingCleanList`
+#### `public inline T `[`PopNext`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_depletable_bag_1a538c9ac61edb58a86a59a505b899d424)`()` 
 
-#### `public inline  `[`Bag`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_bag_1a2acadd083b923e08d5bbabab66bd6492)`(T[] startingCleanList)` 
+Removes and returns the next value in the [IDepletable](#interface_b_g_c_1_1_data_structures_1_1_generic_1_1_i_depletable)
 
-Constructor method for a bag with an array to build from
+#### `public inline bool `[`TryPopNext`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_depletable_bag_1a266615a1ea0c824256b50d5a95fc275f)`(out T value)` 
 
-#### Parameters
-* `startingCleanList`
+Removes the next value in the [IDepletable](#interface_b_g_c_1_1_data_structures_1_1_generic_1_1_i_depletable), if possible, and returns success
 
-#### `public inline void `[`Add`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_bag_1af027787a3438a82559c9b230c8b3b4db)`(T element)` 
+#### `public inline void `[`Reset`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_depletable_bag_1a7a68ddb13f38ef242a3a25b33e89b7d5)`()` 
 
-Add element to the bag
+Fills the bag back up.
 
-#### Parameters
-* `element`
+#### `public inline bool `[`DepleteValue`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_depletable_bag_1acf49fae3f246c9398538f121667ac8a6)`(T value)` 
 
-#### `public inline void `[`AddToBoth`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_bag_1a74fe9150b37d5280160ddb0b60e94394)`(T element)` 
+Mark the first instance of value as depleted
 
-add element to clean list and current bag
+#### `public inline bool `[`DepleteAllValue`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_depletable_bag_1afff7ddbfcc14bfdf70729f5e78cffc2c)`(T value)` 
 
-#### Parameters
-* `element`
+Mark all instances of value as depleted
 
-#### `public inline void `[`Reset`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_bag_1aaad99f592251ea3e692bc09a299bacda)`()` 
+#### `public inline bool `[`ContainsAnywhere`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_depletable_bag_1ad8833537e13a667a064e05428b6193c1)`(T value)` 
 
-Rese tbag to have entire clean list
+Seaches active and depeleted items for value
 
-#### `public inline T `[`Pull`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_bag_1a973ad83603b8b21066784f14e3696c69)`(bool autoReset)` 
+#### `public inline IList< T > `[`GetAvailable`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_depletable_bag_1abc23d5cda5548142c9fd2f465c641f08)`()` 
 
-Pull from the bag and reset if autoreset is set to true else receive default value.
+Returns a list of available items
 
-#### Parameters
-* `autoReset` 
+#### `public inline void `[`CopyAllTo`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_depletable_bag_1a8c18ae7f5067040c92ea4ba8dde35ff4)`(T[] array,int arrayIndex)` 
 
-#### Returns
+Copies active and depleted values
 
-#### `public inline bool `[`IsEmpty`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_bag_1a4e9669d7074b3ae11330283c7feee630)`()` 
+#### `public inline void `[`Add`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_depletable_bag_1a67de89d7f9e36103333ad06ccd5d9521)`(T value)` 
 
-Returns whether or not the bag is empty
+#### `public inline void `[`Clear`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_depletable_bag_1af49a6485db88601f00d4a9bbf983722c)`()` 
 
-#### Returns
+#### `public inline bool `[`Contains`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_depletable_bag_1aecb8256452754343679a716f14964f3d)`(T value)` 
 
-#### `public inline void `[`EmptyBag`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_bag_1aa13f3e9b86dd9d3f28ef31ae2eec406d)`()` 
+#### `public inline void `[`CopyTo`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_depletable_bag_1a560a591b5563dc98eb09f819e5fc1bcc)`(T[] dest,int destIndex)` 
 
-Empty the cleanlist so the bag will be empty.
+#### `public inline bool `[`Remove`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_depletable_bag_1aed0041ebeb097e0280b6c851d239979d)`(T item)` 
+
+#### `public inline `[`IEnumerator`](#class_i_enumerator)`< T > `[`GetEnumerator`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_depletable_bag_1a21089391ec94779c0ae93ca36b1f4c59)`()` 
+
+#### `protected List< T > `[`values`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_depletable_bag_1a0dbf26ad9db841cb8029feacf2112a8e) 
+
+#### `protected int `[`availableCount`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_depletable_bag_1a40f8efa9d47a0b281f5df439f7d2c984) 
+
+# class `BGC::DataStructures::Generic::DepletableList` 
+
+```
+class BGC::DataStructures::Generic::DepletableList
+  : public BGC::DataStructures::Generic::IDepletable< T >
+```  
+
+A depletable/refillable set with an underlying list and defined order.
+
+## Summary
+
+ Members                        | Descriptions                                
+--------------------------------|---------------------------------------------
+`public inline  `[`DepletableList`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_depletable_list_1a4c367ac89f0fea68ba11140d207939e9)`()` | 
+`public inline  `[`DepletableList`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_depletable_list_1a0a0c0b6f17fa536c63822e306c95bafe)`(`[`IEnumerable`](#class_i_enumerable)`< T > values,bool autoRefill)` | 
+`public inline T `[`PopNext`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_depletable_list_1a874aabe9a70c14eb60d841e888b31690)`()` | Removes and returns the next value in the [IDepletable](#interface_b_g_c_1_1_data_structures_1_1_generic_1_1_i_depletable)
+`public inline bool `[`TryPopNext`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_depletable_list_1ad8e7a9cb02134e79ce2ed44926cf7b21)`(out T value)` | Removes the next value in the [IDepletable](#interface_b_g_c_1_1_data_structures_1_1_generic_1_1_i_depletable), if possible, and returns success
+`public inline void `[`Reset`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_depletable_list_1a837ebb266fe5f18a3db7517f10556c7e)`()` | Fills the bag back up.
+`public inline bool `[`DepleteValue`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_depletable_list_1a4a6050ed7e27ee9c2b3d5884e6306d21)`(T value)` | Mark the first instance of value as depleted
+`public inline bool `[`DepleteAllValue`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_depletable_list_1ad6aafe7e060802f8abe2d7420db5ffa7)`(T value)` | Mark all instances of value as depleted
+`public inline bool `[`ContainsAnywhere`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_depletable_list_1a59f4da7e67d3ef230d0a79fd09b5e791)`(T value)` | Seaches active and depeleted items for value
+`public inline IList< T > `[`GetAvailable`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_depletable_list_1abb828e1b69516b4fd894d0f65a4ade9c)`()` | Returns a list of available items
+`public inline void `[`CopyAllTo`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_depletable_list_1a8fc1b92b7810ac0a2e8673f7285c22f2)`(T[] array,int arrayIndex)` | Copies active and depleted values
+`public inline void `[`Add`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_depletable_list_1a3c9e0ac82398d5a1fc4916ced2498a3f)`(T value)` | 
+`public inline void `[`Clear`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_depletable_list_1a75518e573378927236ec38a097119f47)`()` | 
+`public inline bool `[`Contains`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_depletable_list_1af20950661b0db33dd8c3bbc98c190e2e)`(T value)` | 
+`public inline void `[`CopyTo`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_depletable_list_1a4a963708660b6d8f6c64aae50873764b)`(T[] dest,int destIndex)` | 
+`public inline bool `[`Remove`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_depletable_list_1a619adff84409fbd2acfa21ba48b815dc)`(T item)` | 
+`public inline `[`IEnumerator`](#class_i_enumerator)`< T > `[`GetEnumerator`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_depletable_list_1af5e69cbace8ba059dc0f641e941f171c)`()` | 
+`protected List< T > `[`values`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_depletable_list_1a9f6871b3fed8430f280f1403e64ad379) | 
+`protected List< bool > `[`valueDepleted`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_depletable_list_1a4440d079ee95f5d24ef65ef88a9adcb7) | 
+`protected int `[`currentIndex`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_depletable_list_1a8c4fd04df84acbf5c3810825b07268a8) | 
+
+## Members
+
+#### `public inline  `[`DepletableList`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_depletable_list_1a4c367ac89f0fea68ba11140d207939e9)`()` 
+
+#### `public inline  `[`DepletableList`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_depletable_list_1a0a0c0b6f17fa536c63822e306c95bafe)`(`[`IEnumerable`](#class_i_enumerable)`< T > values,bool autoRefill)` 
+
+#### `public inline T `[`PopNext`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_depletable_list_1a874aabe9a70c14eb60d841e888b31690)`()` 
+
+Removes and returns the next value in the [IDepletable](#interface_b_g_c_1_1_data_structures_1_1_generic_1_1_i_depletable)
+
+#### `public inline bool `[`TryPopNext`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_depletable_list_1ad8e7a9cb02134e79ce2ed44926cf7b21)`(out T value)` 
+
+Removes the next value in the [IDepletable](#interface_b_g_c_1_1_data_structures_1_1_generic_1_1_i_depletable), if possible, and returns success
+
+#### `public inline void `[`Reset`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_depletable_list_1a837ebb266fe5f18a3db7517f10556c7e)`()` 
+
+Fills the bag back up.
+
+#### `public inline bool `[`DepleteValue`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_depletable_list_1a4a6050ed7e27ee9c2b3d5884e6306d21)`(T value)` 
+
+Mark the first instance of value as depleted
+
+#### `public inline bool `[`DepleteAllValue`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_depletable_list_1ad6aafe7e060802f8abe2d7420db5ffa7)`(T value)` 
+
+Mark all instances of value as depleted
+
+#### `public inline bool `[`ContainsAnywhere`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_depletable_list_1a59f4da7e67d3ef230d0a79fd09b5e791)`(T value)` 
+
+Seaches active and depeleted items for value
+
+#### `public inline IList< T > `[`GetAvailable`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_depletable_list_1abb828e1b69516b4fd894d0f65a4ade9c)`()` 
+
+Returns a list of available items
+
+#### `public inline void `[`CopyAllTo`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_depletable_list_1a8fc1b92b7810ac0a2e8673f7285c22f2)`(T[] array,int arrayIndex)` 
+
+Copies active and depleted values
+
+#### `public inline void `[`Add`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_depletable_list_1a3c9e0ac82398d5a1fc4916ced2498a3f)`(T value)` 
+
+#### `public inline void `[`Clear`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_depletable_list_1a75518e573378927236ec38a097119f47)`()` 
+
+#### `public inline bool `[`Contains`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_depletable_list_1af20950661b0db33dd8c3bbc98c190e2e)`(T value)` 
+
+#### `public inline void `[`CopyTo`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_depletable_list_1a4a963708660b6d8f6c64aae50873764b)`(T[] dest,int destIndex)` 
+
+#### `public inline bool `[`Remove`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_depletable_list_1a619adff84409fbd2acfa21ba48b815dc)`(T item)` 
+
+#### `public inline `[`IEnumerator`](#class_i_enumerator)`< T > `[`GetEnumerator`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_depletable_list_1af5e69cbace8ba059dc0f641e941f171c)`()` 
+
+#### `protected List< T > `[`values`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_depletable_list_1a9f6871b3fed8430f280f1403e64ad379) 
+
+#### `protected List< bool > `[`valueDepleted`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_depletable_list_1a4440d079ee95f5d24ef65ef88a9adcb7) 
+
+#### `protected int `[`currentIndex`](#class_b_g_c_1_1_data_structures_1_1_generic_1_1_depletable_list_1a8c4fd04df84acbf5c3810825b07268a8) 
 
 # class `BGC::DataStructures::Generic::RingBuffer` 
 
@@ -490,6 +517,7 @@ Set of extensions for unity data structure Vector2
 `class `[`BGC::IO::FilePath`](#class_b_g_c_1_1_i_o_1_1_file_path) | 
 `class `[`BGC::IO::FileReader`](#class_b_g_c_1_1_i_o_1_1_file_reader) | 
 `class `[`BGC::IO::FileWriter`](#class_b_g_c_1_1_i_o_1_1_file_writer) | 
+`class `[`BGC::IO::LogDirectories`](#class_b_g_c_1_1_i_o_1_1_log_directories) | 
 `class `[`BGC::IO::ParsingException`](#class_b_g_c_1_1_i_o_1_1_parsing_exception) | 
 
 # class `BGC::IO::DataManagement` 
@@ -537,11 +565,8 @@ Set of extensions for unity data structure Vector2
 
  Members                        | Descriptions                                
 --------------------------------|---------------------------------------------
-`public const string `[`ErrorLogExtension`](#class_b_g_c_1_1_i_o_1_1_file_reader_1acf6959c58512b3c03cec039b5ccc1b40) | 
 
 ## Members
-
-#### `public const string `[`ErrorLogExtension`](#class_b_g_c_1_1_i_o_1_1_file_reader_1acf6959c58512b3c03cec039b5ccc1b40) 
 
 # class `BGC::IO::FileWriter` 
 
@@ -551,6 +576,27 @@ Set of extensions for unity data structure Vector2
 --------------------------------|---------------------------------------------
 
 ## Members
+
+# class `BGC::IO::LogDirectories` 
+
+## Summary
+
+ Members                        | Descriptions                                
+--------------------------------|---------------------------------------------
+`public const string `[`LogsDirectory`](#class_b_g_c_1_1_i_o_1_1_log_directories_1a058fc982cd5afe02bbc12de81466f86d) | 
+`public const string `[`S3StagingDirectory`](#class_b_g_c_1_1_i_o_1_1_log_directories_1a307bc1ae66c4861edf087672b05b0bdf) | 
+`public const string `[`ExceptionsDirectory`](#class_b_g_c_1_1_i_o_1_1_log_directories_1a4de65b77b489fbef27bcc9a7c212baa5) | 
+`public const string `[`S3PermanentDirectory`](#class_b_g_c_1_1_i_o_1_1_log_directories_1a8d79c25b7072ea0a12f26600c27b003b) | 
+
+## Members
+
+#### `public const string `[`LogsDirectory`](#class_b_g_c_1_1_i_o_1_1_log_directories_1a058fc982cd5afe02bbc12de81466f86d) 
+
+#### `public const string `[`S3StagingDirectory`](#class_b_g_c_1_1_i_o_1_1_log_directories_1a307bc1ae66c4861edf087672b05b0bdf) 
+
+#### `public const string `[`ExceptionsDirectory`](#class_b_g_c_1_1_i_o_1_1_log_directories_1a4de65b77b489fbef27bcc9a7c212baa5) 
+
+#### `public const string `[`S3PermanentDirectory`](#class_b_g_c_1_1_i_o_1_1_log_directories_1a8d79c25b7072ea0a12f26600c27b003b) 
 
 # class `BGC::IO::ParsingException` 
 
@@ -571,6 +617,143 @@ class BGC::IO::ParsingException
 #### `public string `[`correctiveAction`](#class_b_g_c_1_1_i_o_1_1_parsing_exception_1aa93174bb22d95a6b5304dbaf3f9acbd3) 
 
 #### `public inline  `[`ParsingException`](#class_b_g_c_1_1_i_o_1_1_parsing_exception_1a25e959a6826174ef343b110d84162836)`(string message,string correctiveAction)` 
+
+# namespace `BGC::IO::Logging` 
+
+## Summary
+
+ Members                        | Descriptions                                
+--------------------------------|---------------------------------------------
+`class `[`BGC::IO::Logging::Logger`](#class_b_g_c_1_1_i_o_1_1_logging_1_1_logger) | 
+`class `[`BGC::IO::Logging::LoggingKeys`](#class_b_g_c_1_1_i_o_1_1_logging_1_1_logging_keys) | 
+
+# class `BGC::IO::Logging::Logger` 
+
+## Summary
+
+ Members                        | Descriptions                                
+--------------------------------|---------------------------------------------
+`public inline  `[`Logger`](#class_b_g_c_1_1_i_o_1_1_logging_1_1_logger_1ad5ae29329c0f13e39a98dcc5edafdc95)`(`[`LogType`](#class_b_g_c_1_1_i_o_1_1_logging_1_1_logger_1ab03895c7cf8f5f594c231aa9513062d9)` type,string applicationName,string applicationVersion,string userName,int sessionNumber,int runNumber,string delimiter)` | 
+`public inline void `[`PushLine`](#class_b_g_c_1_1_i_o_1_1_logging_1_1_logger_1a450f8ca3d659f68fdb2d7b1ac07ec630)`(params IConvertible[] strings)` | Push a line to the logger. a file
+`public inline void `[`PushString`](#class_b_g_c_1_1_i_o_1_1_logging_1_1_logger_1a7de8cce7b2ce75b9aaf49bf10ed2f6ac)`(string str)` | Push a string to the logger. Will throw an exception if the logger hasn't been opened
+`public inline void `[`CloseFile`](#class_b_g_c_1_1_i_o_1_1_logging_1_1_logger_1ad80e25518f6a0ba4af943695cfed4d95)`()` | 
+`public inline void `[`CloseFile`](#class_b_g_c_1_1_i_o_1_1_logging_1_1_logger_1a10c1499e6315338e7e1194a50baf001e)`(string userName,string bucket,string serverPath)` | 
+`protected const string `[`dateTimeFormat`](#class_b_g_c_1_1_i_o_1_1_logging_1_1_logger_1ac11f47be888b85c7ba1bd27c6c354b85) | 
+`protected const string `[`bgcExtension`](#class_b_g_c_1_1_i_o_1_1_logging_1_1_logger_1ade142db0b9a30030077b3d1b5006da33) | 
+`protected string `[`delimiter`](#class_b_g_c_1_1_i_o_1_1_logging_1_1_logger_1a3004e4c89ccf17420c790e9401a3bb6e) | 
+`protected abstract `[`JsonObject`](#class_light_json_1_1_json_object)` `[`ConstructColumnMapping`](#class_b_g_c_1_1_i_o_1_1_logging_1_1_logger_1af43a9c04992c29f14686307c803c00fe)`()` | 
+`protected abstract `[`JsonObject`](#class_light_json_1_1_json_object)` `[`ConstructValueMapping`](#class_b_g_c_1_1_i_o_1_1_logging_1_1_logger_1ad4af09334bc0c1ca6d2af991a33083bd)`()` | 
+`protected inline void `[`ApplyHeaders`](#class_b_g_c_1_1_i_o_1_1_logging_1_1_logger_1ac3c823ee08460e7df8a839a8e6eddda9)`()` | 
+`protected inline string `[`GetNewLogName`](#class_b_g_c_1_1_i_o_1_1_logging_1_1_logger_1aa343bfd83dbffc1daa979f6c7a6a3be8)`(string userName,int runNumber,int session)` | 
+`protected inline string `[`GetSummaryFileName`](#class_b_g_c_1_1_i_o_1_1_logging_1_1_logger_1a725994630d9161f4d356646e23823a91)`(string userName,int sessionNumber)` | 
+`protected inline string `[`GetExceptionFileName`](#class_b_g_c_1_1_i_o_1_1_logging_1_1_logger_1a100a55da9153f0db61ef2f70d5ce100f)`()` | 
+`protected inline string `[`PathForLogFile`](#class_b_g_c_1_1_i_o_1_1_logging_1_1_logger_1a8e3d2b4713248800d39bda7b2a782c7e)`(string userName,string filename)` | 
+`protected inline void `[`ApplyRequiredFields`](#class_b_g_c_1_1_i_o_1_1_logging_1_1_logger_1a002e8058d833237a66cb935823b7af73)`(`[`JsonObject`](#class_light_json_1_1_json_object)` jo)` | 
+
+## Members
+
+#### `public inline  `[`Logger`](#class_b_g_c_1_1_i_o_1_1_logging_1_1_logger_1ad5ae29329c0f13e39a98dcc5edafdc95)`(`[`LogType`](#class_b_g_c_1_1_i_o_1_1_logging_1_1_logger_1ab03895c7cf8f5f594c231aa9513062d9)` type,string applicationName,string applicationVersion,string userName,int sessionNumber,int runNumber,string delimiter)` 
+
+#### `public inline void `[`PushLine`](#class_b_g_c_1_1_i_o_1_1_logging_1_1_logger_1a450f8ca3d659f68fdb2d7b1ac07ec630)`(params IConvertible[] strings)` 
+
+Push a line to the logger. a file
+
+#### Parameters
+* `line`
+
+#### `public inline void `[`PushString`](#class_b_g_c_1_1_i_o_1_1_logging_1_1_logger_1a7de8cce7b2ce75b9aaf49bf10ed2f6ac)`(string str)` 
+
+Push a string to the logger. Will throw an exception if the logger hasn't been opened
+
+#### Parameters
+* `str`
+
+#### `public inline void `[`CloseFile`](#class_b_g_c_1_1_i_o_1_1_logging_1_1_logger_1ad80e25518f6a0ba4af943695cfed4d95)`()` 
+
+#### `public inline void `[`CloseFile`](#class_b_g_c_1_1_i_o_1_1_logging_1_1_logger_1a10c1499e6315338e7e1194a50baf001e)`(string userName,string bucket,string serverPath)` 
+
+#### `protected const string `[`dateTimeFormat`](#class_b_g_c_1_1_i_o_1_1_logging_1_1_logger_1ac11f47be888b85c7ba1bd27c6c354b85) 
+
+#### `protected const string `[`bgcExtension`](#class_b_g_c_1_1_i_o_1_1_logging_1_1_logger_1ade142db0b9a30030077b3d1b5006da33) 
+
+#### `protected string `[`delimiter`](#class_b_g_c_1_1_i_o_1_1_logging_1_1_logger_1a3004e4c89ccf17420c790e9401a3bb6e) 
+
+#### `protected abstract `[`JsonObject`](#class_light_json_1_1_json_object)` `[`ConstructColumnMapping`](#class_b_g_c_1_1_i_o_1_1_logging_1_1_logger_1af43a9c04992c29f14686307c803c00fe)`()` 
+
+#### `protected abstract `[`JsonObject`](#class_light_json_1_1_json_object)` `[`ConstructValueMapping`](#class_b_g_c_1_1_i_o_1_1_logging_1_1_logger_1ad4af09334bc0c1ca6d2af991a33083bd)`()` 
+
+#### `protected inline void `[`ApplyHeaders`](#class_b_g_c_1_1_i_o_1_1_logging_1_1_logger_1ac3c823ee08460e7df8a839a8e6eddda9)`()` 
+
+#### `protected inline string `[`GetNewLogName`](#class_b_g_c_1_1_i_o_1_1_logging_1_1_logger_1aa343bfd83dbffc1daa979f6c7a6a3be8)`(string userName,int runNumber,int session)` 
+
+#### `protected inline string `[`GetSummaryFileName`](#class_b_g_c_1_1_i_o_1_1_logging_1_1_logger_1a725994630d9161f4d356646e23823a91)`(string userName,int sessionNumber)` 
+
+#### `protected inline string `[`GetExceptionFileName`](#class_b_g_c_1_1_i_o_1_1_logging_1_1_logger_1a100a55da9153f0db61ef2f70d5ce100f)`()` 
+
+#### `protected inline string `[`PathForLogFile`](#class_b_g_c_1_1_i_o_1_1_logging_1_1_logger_1a8e3d2b4713248800d39bda7b2a782c7e)`(string userName,string filename)` 
+
+#### `protected inline void `[`ApplyRequiredFields`](#class_b_g_c_1_1_i_o_1_1_logging_1_1_logger_1a002e8058d833237a66cb935823b7af73)`(`[`JsonObject`](#class_light_json_1_1_json_object)` jo)` 
+
+# class `BGC::IO::Logging::LoggingKeys` 
+
+## Summary
+
+ Members                        | Descriptions                                
+--------------------------------|---------------------------------------------
+`public const string `[`GameName`](#class_b_g_c_1_1_i_o_1_1_logging_1_1_logging_keys_1a69374d0e2d29ccf48ba81bc28ee81283) | 
+`public const string `[`Version`](#class_b_g_c_1_1_i_o_1_1_logging_1_1_logging_keys_1a6ef397c5e00c48aa31a397609d1df1ab) | 
+`public const string `[`UserName`](#class_b_g_c_1_1_i_o_1_1_logging_1_1_logging_keys_1ac62f951e5a416c4eebd73c16d40f120e) | 
+`public const string `[`Session`](#class_b_g_c_1_1_i_o_1_1_logging_1_1_logging_keys_1ae4c17b5ec70fe61b1bb950d4023e3c69) | 
+`public const string `[`DeviceID`](#class_b_g_c_1_1_i_o_1_1_logging_1_1_logging_keys_1ab1221d95cb58100efdeaf17babafa64f) | 
+`public const string `[`RunNumber`](#class_b_g_c_1_1_i_o_1_1_logging_1_1_logging_keys_1a2a7932411f57faa251d1c6cbc223cdce) | 
+`public const string `[`Delimiter`](#class_b_g_c_1_1_i_o_1_1_logging_1_1_logging_keys_1af1d02211120bc7c236f077eba6959741) | 
+`public const string `[`ColumnMapping`](#class_b_g_c_1_1_i_o_1_1_logging_1_1_logging_keys_1aa57688bd92f4da5f46c1335ee06f4dfe) | 
+`public const string `[`DefaultColumn`](#class_b_g_c_1_1_i_o_1_1_logging_1_1_logging_keys_1a920d7439a33781b7a9df116daab05710) | 
+`public const string `[`ValueMapping`](#class_b_g_c_1_1_i_o_1_1_logging_1_1_logging_keys_1aeb0f7b104b5725799dbb5514ac321227) | 
+
+## Members
+
+#### `public const string `[`GameName`](#class_b_g_c_1_1_i_o_1_1_logging_1_1_logging_keys_1a69374d0e2d29ccf48ba81bc28ee81283) 
+
+#### `public const string `[`Version`](#class_b_g_c_1_1_i_o_1_1_logging_1_1_logging_keys_1a6ef397c5e00c48aa31a397609d1df1ab) 
+
+#### `public const string `[`UserName`](#class_b_g_c_1_1_i_o_1_1_logging_1_1_logging_keys_1ac62f951e5a416c4eebd73c16d40f120e) 
+
+#### `public const string `[`Session`](#class_b_g_c_1_1_i_o_1_1_logging_1_1_logging_keys_1ae4c17b5ec70fe61b1bb950d4023e3c69) 
+
+#### `public const string `[`DeviceID`](#class_b_g_c_1_1_i_o_1_1_logging_1_1_logging_keys_1ab1221d95cb58100efdeaf17babafa64f) 
+
+#### `public const string `[`RunNumber`](#class_b_g_c_1_1_i_o_1_1_logging_1_1_logging_keys_1a2a7932411f57faa251d1c6cbc223cdce) 
+
+#### `public const string `[`Delimiter`](#class_b_g_c_1_1_i_o_1_1_logging_1_1_logging_keys_1af1d02211120bc7c236f077eba6959741) 
+
+#### `public const string `[`ColumnMapping`](#class_b_g_c_1_1_i_o_1_1_logging_1_1_logging_keys_1aa57688bd92f4da5f46c1335ee06f4dfe) 
+
+#### `public const string `[`DefaultColumn`](#class_b_g_c_1_1_i_o_1_1_logging_1_1_logging_keys_1a920d7439a33781b7a9df116daab05710) 
+
+#### `public const string `[`ValueMapping`](#class_b_g_c_1_1_i_o_1_1_logging_1_1_logging_keys_1aeb0f7b104b5725799dbb5514ac321227) 
+
+# namespace `BGC::MonoUtility` 
+
+## Summary
+
+ Members                        | Descriptions                                
+--------------------------------|---------------------------------------------
+`class `[`BGC::MonoUtility::DestroyOnDestroy`](#class_b_g_c_1_1_mono_utility_1_1_destroy_on_destroy) | 
+
+# class `BGC::MonoUtility::DestroyOnDestroy` 
+
+```
+class BGC::MonoUtility::DestroyOnDestroy
+  : public MonoBehaviour
+```  
+
+## Summary
+
+ Members                        | Descriptions                                
+--------------------------------|---------------------------------------------
+
+## Members
 
 # namespace `BGC::UI` 
 
@@ -622,6 +805,9 @@ Set of extensions to image that allow for easy modification of the image's color
 `class `[`BGC::Utility::CoroutineUtility`](#class_b_g_c_1_1_utility_1_1_coroutine_utility) | 
 `class `[`BGC::Utility::EmptyMonobehaviour`](#class_b_g_c_1_1_utility_1_1_empty_monobehaviour) | 
 `class `[`BGC::Utility::EnumUtility`](#class_b_g_c_1_1_utility_1_1_enum_utility) | 
+`class `[`BGC::Utility::IdManager`](#class_b_g_c_1_1_utility_1_1_id_manager) | 
+`class `[`BGC::Utility::LogFilesTos3`](#class_b_g_c_1_1_utility_1_1_log_files_tos3) | 
+`class `[`BGC::Utility::ReservedFiles`](#class_b_g_c_1_1_utility_1_1_reserved_files) | 
 
 # class `BGC::Utility::CoroutineUtility` 
 
@@ -647,6 +833,33 @@ class BGC::Utility::EmptyMonobehaviour
 ## Members
 
 # class `BGC::Utility::EnumUtility` 
+
+## Summary
+
+ Members                        | Descriptions                                
+--------------------------------|---------------------------------------------
+
+## Members
+
+# class `BGC::Utility::IdManager` 
+
+## Summary
+
+ Members                        | Descriptions                                
+--------------------------------|---------------------------------------------
+
+## Members
+
+# class `BGC::Utility::LogFilesTos3` 
+
+## Summary
+
+ Members                        | Descriptions                                
+--------------------------------|---------------------------------------------
+
+## Members
+
+# class `BGC::Utility::ReservedFiles` 
 
 ## Summary
 
@@ -683,11 +896,42 @@ class BGC::Utility::Inspector::ReadOnlyAttribute
 
  Members                        | Descriptions                                
 --------------------------------|---------------------------------------------
+`class `[`BGC::Utility::Math::ByteMath`](#class_b_g_c_1_1_utility_1_1_math_1_1_byte_math) | 
 `class `[`BGC::Utility::Math::Combinatorics`](#class_b_g_c_1_1_utility_1_1_math_1_1_combinatorics) | 
+`class `[`BGC::Utility::Math::Conversion`](#class_b_g_c_1_1_utility_1_1_math_1_1_conversion) | 
+`class `[`BGC::Utility::Math::CustomRandom`](#class_b_g_c_1_1_utility_1_1_math_1_1_custom_random) | 
 `class `[`BGC::Utility::Math::GeneralMath`](#class_b_g_c_1_1_utility_1_1_math_1_1_general_math) | 
 `class `[`BGC::Utility::Math::Probability`](#class_b_g_c_1_1_utility_1_1_math_1_1_probability) | 
+`class `[`BGC::Utility::Math::SetOperations`](#class_b_g_c_1_1_utility_1_1_math_1_1_set_operations) | 
+
+# class `BGC::Utility::Math::ByteMath` 
+
+## Summary
+
+ Members                        | Descriptions                                
+--------------------------------|---------------------------------------------
+
+## Members
 
 # class `BGC::Utility::Math::Combinatorics` 
+
+## Summary
+
+ Members                        | Descriptions                                
+--------------------------------|---------------------------------------------
+
+## Members
+
+# class `BGC::Utility::Math::Conversion` 
+
+## Summary
+
+ Members                        | Descriptions                                
+--------------------------------|---------------------------------------------
+
+## Members
+
+# class `BGC::Utility::Math::CustomRandom` 
 
 ## Summary
 
@@ -706,6 +950,61 @@ class BGC::Utility::Inspector::ReadOnlyAttribute
 ## Members
 
 # class `BGC::Utility::Math::Probability` 
+
+## Summary
+
+ Members                        | Descriptions                                
+--------------------------------|---------------------------------------------
+
+## Members
+
+# class `BGC::Utility::Math::SetOperations` 
+
+## Summary
+
+ Members                        | Descriptions                                
+--------------------------------|---------------------------------------------
+
+## Members
+
+# namespace `BGC::Web` 
+
+## Summary
+
+ Members                        | Descriptions                                
+--------------------------------|---------------------------------------------
+`class `[`BGC::Web::AWSServer`](#class_b_g_c_1_1_web_1_1_a_w_s_server) | 
+
+# class `BGC::Web::AWSServer` 
+
+## Summary
+
+ Members                        | Descriptions                                
+--------------------------------|---------------------------------------------
+`public const string `[`ApiUrl`](#class_b_g_c_1_1_web_1_1_a_w_s_server_1a6b77ef9487de24fa44aa22c93e2c10a4) | 
+`public const string `[`ApiKey`](#class_b_g_c_1_1_web_1_1_a_w_s_server_1a17297c455c5c500ad64eb7db00bfe1d0) | 
+`public const string `[`CacheControl`](#class_b_g_c_1_1_web_1_1_a_w_s_server_1a1ddaac83c024fcd3cb7ec74f8b3b7cf0) | 
+`public const string `[`BGCExtension`](#class_b_g_c_1_1_web_1_1_a_w_s_server_1a9643e723b971ab6a8a29f93b1cca75d6) | 
+
+## Members
+
+#### `public const string `[`ApiUrl`](#class_b_g_c_1_1_web_1_1_a_w_s_server_1a6b77ef9487de24fa44aa22c93e2c10a4) 
+
+#### `public const string `[`ApiKey`](#class_b_g_c_1_1_web_1_1_a_w_s_server_1a17297c455c5c500ad64eb7db00bfe1d0) 
+
+#### `public const string `[`CacheControl`](#class_b_g_c_1_1_web_1_1_a_w_s_server_1a1ddaac83c024fcd3cb7ec74f8b3b7cf0) 
+
+#### `public const string `[`BGCExtension`](#class_b_g_c_1_1_web_1_1_a_w_s_server_1a9643e723b971ab6a8a29f93b1cca75d6) 
+
+# namespace `BGC::Web::Utility` 
+
+## Summary
+
+ Members                        | Descriptions                                
+--------------------------------|---------------------------------------------
+`class `[`BGC::Web::Utility::Rest`](#class_b_g_c_1_1_web_1_1_utility_1_1_rest) | 
+
+# class `BGC::Web::Utility::Rest` 
 
 ## Summary
 
@@ -1283,14 +1582,23 @@ The column position, 0-based.
 
 The line position, 0-based.
 
-# class `Conversion` 
+# class `BGC::Web::AWSServer::BodyKeys` 
 
 ## Summary
 
  Members                        | Descriptions                                
 --------------------------------|---------------------------------------------
+`public const string `[`Bucket`](#class_b_g_c_1_1_web_1_1_a_w_s_server_1_1_body_keys_1a01fab75ad6d7680fded8ad06678b286a) | 
+`public const string `[`Path`](#class_b_g_c_1_1_web_1_1_a_w_s_server_1_1_body_keys_1ab56d1c742479b553be9cf6681a62a37e) | 
+`public const string `[`Content`](#class_b_g_c_1_1_web_1_1_a_w_s_server_1_1_body_keys_1a547accda3d0c1aa3a0053f6bac5ab294) | 
 
 ## Members
+
+#### `public const string `[`Bucket`](#class_b_g_c_1_1_web_1_1_a_w_s_server_1_1_body_keys_1a01fab75ad6d7680fded8ad06678b286a) 
+
+#### `public const string `[`Path`](#class_b_g_c_1_1_web_1_1_a_w_s_server_1_1_body_keys_1ab56d1c742479b553be9cf6681a62a37e) 
+
+#### `public const string `[`Content`](#class_b_g_c_1_1_web_1_1_a_w_s_server_1_1_body_keys_1a547accda3d0c1aa3a0053f6bac5ab294) 
 
 # class `Exception` 
 
@@ -1300,6 +1608,21 @@ The line position, 0-based.
 --------------------------------|---------------------------------------------
 
 ## Members
+
+# class `BGC::Web::AWSServer::HeaderKeys` 
+
+## Summary
+
+ Members                        | Descriptions                                
+--------------------------------|---------------------------------------------
+`public const string `[`ApiKey`](#class_b_g_c_1_1_web_1_1_a_w_s_server_1_1_header_keys_1ae45b31d3912b0c3274abe58e0c9217f4) | 
+`public const string `[`CacheControl`](#class_b_g_c_1_1_web_1_1_a_w_s_server_1_1_header_keys_1a46899841cfd1dbdb20b94f5f9b5f8f26) | 
+
+## Members
+
+#### `public const string `[`ApiKey`](#class_b_g_c_1_1_web_1_1_a_w_s_server_1_1_header_keys_1ae45b31d3912b0c3274abe58e0c9217f4) 
+
+#### `public const string `[`CacheControl`](#class_b_g_c_1_1_web_1_1_a_w_s_server_1_1_header_keys_1a46899841cfd1dbdb20b94f5f9b5f8f26) 
 
 # class `ICollection` 
 
