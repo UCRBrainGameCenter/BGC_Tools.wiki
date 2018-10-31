@@ -1965,8 +1965,23 @@ class BGC::Utility::Inspector::ReadOnlyAttribute
  Members                        | Descriptions                                
 --------------------------------|---------------------------------------------
 `class `[`BGC::Utility::Unity::EditorLog`](#class_b_g_c_1_1_utility_1_1_unity_1_1_editor_log) | 
+`class `[`BGC::Utility::Unity::ScreenShotOnButtonPress`](#class_b_g_c_1_1_utility_1_1_unity_1_1_screen_shot_on_button_press) | 
 
 # class `BGC::Utility::Unity::EditorLog` 
+
+## Summary
+
+ Members                        | Descriptions                                
+--------------------------------|---------------------------------------------
+
+## Members
+
+# class `BGC::Utility::Unity::ScreenShotOnButtonPress` 
+
+```
+class BGC::Utility::Unity::ScreenShotOnButtonPress
+  : public MonoBehaviour
+```  
 
 ## Summary
 
